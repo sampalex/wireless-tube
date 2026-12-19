@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-18T17:59:09Z",
- "generated_at_pt": "Dec 18, 2026 9:59 AM PT",
+ "generated_at": "2026-12-19T17:26:45Z",
+ "generated_at_pt": "Dec 19, 2026 9:26 AM PT",
  "last_run": {
-  "run_id": 47,
-  "started_at_pt": "Dec 18, 2026 9:57 AM PT",
+  "run_id": 48,
+  "started_at_pt": "Dec 19, 2026 9:26 AM PT",
   "stats": {
    "hn": {
     "status": "ok",
-    "fetched": 63,
+    "fetched": 61,
     "old": 0,
-    "dropped": 63,
+    "dropped": 61,
     "borderline": 0,
     "passed": 0,
     "duplicates": 0,
@@ -19,29 +19,29 @@
    },
    "arxiv": {
     "status": "ok",
-    "fetched": 61,
+    "fetched": 53,
     "old": 0,
     "dropped": 4,
     "borderline": 0,
-    "passed": 57,
-    "duplicates": 46,
-    "new": 11,
+    "passed": 49,
+    "duplicates": 49,
+    "new": 0,
     "baseline": 0,
     "errors": [],
-    "dup_by_id": 46
+    "dup_by_id": 49
    },
    "youtube": {
     "status": "ok",
-    "fetched": 26,
+    "fetched": 7,
     "old": 0,
-    "dropped": 17,
-    "borderline": 1,
-    "passed": 8,
-    "duplicates": 5,
-    "new": 3,
+    "dropped": 3,
+    "borderline": 0,
+    "passed": 4,
+    "duplicates": 3,
+    "new": 1,
     "baseline": 0,
     "errors": [],
-    "dup_by_id": 5
+    "dup_by_id": 3
    },
    "youtube_api": {
     "status": "skipped (YOUTUBE_API_KEY not set)",
@@ -107,20 +107,20 @@
   }
  },
  "counts": {
-  "total": 798,
-  "videos": 141,
+  "total": 799,
+  "videos": 142,
   "seed": 109,
-  "new_7d": 82,
-  "new_today": 26
+  "new_7d": 81,
+  "new_today": 15
  },
  "badge_days": 7,
  "topics": [
   {
    "id": "5g",
    "label": "5G",
-   "count": 82,
-   "videos": 11,
-   "new": 8,
+   "count": 83,
+   "videos": 12,
+   "new": 9,
    "new_today": 1
   },
   {
@@ -128,8 +128,8 @@
    "label": "6G",
    "count": 226,
    "videos": 60,
-   "new": 27,
-   "new_today": 8
+   "new": 25,
+   "new_today": 4
   },
   {
    "id": "wifi",
@@ -161,7 +161,7 @@
    "count": 166,
    "videos": 13,
    "new": 19,
-   "new_today": 9
+   "new_today": 3
   },
   {
    "id": "massive-mimo",
@@ -169,7 +169,7 @@
    "count": 62,
    "videos": 10,
    "new": 9,
-   "new_today": 3
+   "new_today": 2
   },
   {
    "id": "other",
@@ -181,6 +181,29 @@
   }
  ],
  "items": [
+  {
+   "key": "yt:Qkis_4cRB3w",
+   "title": "5G NR RACH Fully Explained: Msg1 to Msg4 + What happens when 2 phones collide",
+   "url": "https://www.youtube.com/watch?v=Qkis_4cRB3w",
+   "kind": "video",
+   "topic": "5g",
+   "topic_label": "5G",
+   "site": "YouTube · Wireless & AI",
+   "origin": "check",
+   "published_at": "2026-12-19T04:30:24+00:00",
+   "first_seen_at": "2026-12-19T17:26:17Z",
+   "first_seen_pt": "Dec 19, 2026",
+   "is_new": true,
+   "new_today": true,
+   "discussion_url": null,
+   "sources": [
+    "youtube"
+   ],
+   "score": 13,
+   "citation_count": null,
+   "comment_count": null,
+   "rank": 0.97366
+  },
   {
    "key": "yt:_ew62-8Z1a4",
    "title": "Sub-6 and mmWave, same test bench.",
@@ -202,7 +225,7 @@
    "score": 13,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.886087
+   "rank": 0.844225
   },
   {
    "key": "yt:Yd7oLxjCg0U",
@@ -225,7 +248,7 @@
    "score": 13,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.779875
+   "rank": 0.74303
   },
   {
    "key": "yt:1EKftMB3PFo",
@@ -248,7 +271,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:1P1wEVPaKHI",
@@ -271,7 +294,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:EGyVOGq_n4w",
@@ -294,7 +317,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:F_w6-CeOVps",
@@ -317,7 +340,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:H68y7FpuwkI",
@@ -340,7 +363,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:fLLqX31RGVs",
@@ -363,7 +386,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:qerqp69ojQw",
@@ -386,7 +409,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:nkIfd2Op3Cw",
@@ -409,7 +432,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.065656
+   "rank": 0.062554
   },
   {
    "key": "yt:Or4QNSnTpHY",
@@ -432,7 +455,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.065656
+   "rank": 0.062554
   },
   {
    "key": "arxiv:2612.26454",
@@ -447,15 +470,15 @@
    "first_seen_at": "2026-12-17T18:11:17Z",
    "first_seen_pt": "Dec 17, 2026",
    "is_new": true,
-   "new_today": true,
+   "new_today": false,
    "discussion_url": null,
    "sources": [
     "arxiv"
    ],
    "score": 13,
-   "citation_count": null,
+   "citation_count": 0,
    "comment_count": null,
-   "rank": 0.89505
+   "rank": 0.852764
   },
   {
    "key": "arxiv:2612.24547",
@@ -478,7 +501,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.855627
+   "rank": 0.815204
   },
   {
    "key": "arxiv:2612.22701",
@@ -501,7 +524,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.818844
+   "rank": 0.780158
   },
   {
    "key": "arxiv:2612.22147",
@@ -524,7 +547,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.811437
+   "rank": 0.773101
   },
   {
    "key": "arxiv:2612.19792",
@@ -547,7 +570,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.730004
+   "rank": 0.695516
   },
   {
    "key": "arxiv:2612.18056",
@@ -570,7 +593,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.691183
+   "rank": 0.658529
   },
   {
    "key": "arxiv:2612.15844",
@@ -593,7 +616,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.646055
+   "rank": 0.615533
   },
   {
    "key": "arxiv:2612.13886",
@@ -616,7 +639,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.611128
+   "rank": 0.582256
   },
   {
    "key": "arxiv:2612.13275",
@@ -639,7 +662,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.605169
+   "rank": 0.576578
   },
   {
    "key": "arxiv:2612.08923",
@@ -662,7 +685,7 @@
    "score": 7,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.596452
+   "rank": 0.571821
   },
   {
    "key": "arxiv:2612.12615",
@@ -685,7 +708,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.596306
+   "rank": 0.568134
   },
   {
    "key": "arxiv:2612.11668",
@@ -708,7 +731,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.581042
+   "rank": 0.553592
   },
   {
    "key": "arxiv:2612.10159",
@@ -731,7 +754,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.560301
+   "rank": 0.53383
   },
   {
    "key": "arxiv:2612.09883",
@@ -754,7 +777,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.551023
+   "rank": 0.52499
   },
   {
    "key": "arxiv:2612.09502",
@@ -777,7 +800,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.541131
+   "rank": 0.515566
   },
   {
    "key": "arxiv:2612.07211",
@@ -800,7 +823,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.492082
+   "rank": 0.468834
   },
   {
    "key": "arxiv:2612.00344",
@@ -823,7 +846,7 @@
    "score": 13,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.487674
+   "rank": 0.468182
   },
   {
    "key": "arxiv:2612.05449",
@@ -846,7 +869,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.468819
+   "rank": 0.44667
   },
   {
    "key": "arxiv:2612.03714",
@@ -869,7 +892,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.447522
+   "rank": 0.426379
   },
   {
    "key": "arxiv:2612.00763",
@@ -892,7 +915,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.417446
+   "rank": 0.397724
   },
   {
    "key": "arxiv:2612.00403",
@@ -915,7 +938,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.413241
+   "rank": 0.393718
   },
   {
    "key": "arxiv:2612.00321",
@@ -938,7 +961,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.412363
+   "rank": 0.392881
   },
   {
    "key": "arxiv:2611.41159",
@@ -961,7 +984,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.406335
+   "rank": 0.387138
   },
   {
    "key": "arxiv:2611.08949",
@@ -984,7 +1007,7 @@
    "score": 11,
    "citation_count": 9,
    "comment_count": null,
-   "rank": 0.370886
+   "rank": 0.365149
   },
   {
    "key": "arxiv:2611.37545",
@@ -1007,7 +1030,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.351164
+   "rank": 0.334573
   },
   {
    "key": "arxiv:2611.37337",
@@ -1030,7 +1053,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.349387
+   "rank": 0.332881
   },
   {
    "key": "arxiv:2611.36959",
@@ -1053,7 +1076,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.3452
+   "rank": 0.328892
   },
   {
    "key": "arxiv:2611.27497",
@@ -1076,7 +1099,7 @@
    "score": 11,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.321862
+   "rank": 0.310204
   },
   {
    "key": "arxiv:2611.33898",
@@ -1099,7 +1122,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.313233
+   "rank": 0.298434
   },
   {
    "key": "arxiv:2611.32258",
@@ -1122,30 +1145,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.299473
-  },
-  {
-   "key": "arxiv:2611.32197",
-   "title": "Net-Gain-Optimized Constellation Shaping for the 5G NR DFT-s-OFDM Uplink: Probabilistic, Geometric, and Joint Designs",
-   "url": "https://arxiv.org/abs/2611.32197",
-   "kind": "paper",
-   "topic": "5g",
-   "topic_label": "5G",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-24T08:45:08Z",
-   "first_seen_at": "2026-11-25T22:06:32Z",
-   "first_seen_pt": "Nov 25, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 15,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.299003
+   "rank": 0.285325
   },
   {
    "key": "arxiv:2611.23826",
@@ -1168,7 +1168,30 @@
    "score": 9,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.295287
+   "rank": 0.284885
+  },
+  {
+   "key": "arxiv:2611.32197",
+   "title": "Net-Gain-Optimized Constellation Shaping for the 5G NR DFT-s-OFDM Uplink: Probabilistic, Geometric, and Joint Designs",
+   "url": "https://arxiv.org/abs/2611.32197",
+   "kind": "paper",
+   "topic": "5g",
+   "topic_label": "5G",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-24T08:45:08Z",
+   "first_seen_at": "2026-11-25T22:06:32Z",
+   "first_seen_pt": "Nov 25, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 15,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.284877
   },
   {
    "key": "arxiv:2611.30528",
@@ -1191,30 +1214,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.286291
-  },
-  {
-   "key": "arxiv:2611.29756",
-   "title": "Mitigating Nested GTP Attacks: A Closed-Loop eBPF Defense for 5G and Beyond Networks",
-   "url": "https://arxiv.org/abs/2611.29756",
-   "kind": "paper",
-   "topic": "5g",
-   "topic_label": "5G",
-   "site": "arXiv cs.CR",
-   "origin": "check",
-   "published_at": "2026-11-22T20:40:52Z",
-   "first_seen_at": "2026-11-24T22:53:13Z",
-   "first_seen_pt": "Nov 24, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 7,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.277561
+   "rank": 0.272766
   },
   {
    "key": "arxiv:2611.09184",
@@ -1237,7 +1237,30 @@
    "score": 13,
    "citation_count": 3,
    "comment_count": null,
-   "rank": 0.272912
+   "rank": 0.267114
+  },
+  {
+   "key": "arxiv:2611.29756",
+   "title": "Mitigating Nested GTP Attacks: A Closed-Loop eBPF Defense for 5G and Beyond Networks",
+   "url": "https://arxiv.org/abs/2611.29756",
+   "kind": "paper",
+   "topic": "5g",
+   "topic_label": "5G",
+   "site": "arXiv cs.CR",
+   "origin": "check",
+   "published_at": "2026-11-22T20:40:52Z",
+   "first_seen_at": "2026-11-24T22:53:13Z",
+   "first_seen_pt": "Nov 24, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 7,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.264448
   },
   {
    "key": "arxiv:2611.08970",
@@ -1260,7 +1283,7 @@
    "score": 9,
    "citation_count": 2,
    "comment_count": null,
-   "rank": 0.240595
+   "rank": 0.234851
   },
   {
    "key": "arxiv:2611.26828",
@@ -1283,7 +1306,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.239592
+   "rank": 0.228273
   },
   {
    "key": "arxiv:2611.25736",
@@ -1306,7 +1329,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.233451
+   "rank": 0.222422
   },
   {
    "key": "arxiv:2611.25350",
@@ -1329,7 +1352,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.230094
+   "rank": 0.219223
   },
   {
    "key": "arxiv:2611.25262",
@@ -1352,30 +1375,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.228715
-  },
-  {
-   "key": "arxiv:2611.24208",
-   "title": "Conditional What-If Generation for Radio Access Network Energy under Rare and Unseen Contexts",
-   "url": "https://arxiv.org/abs/2611.24208",
-   "kind": "paper",
-   "topic": "5g",
-   "topic_label": "5G",
-   "site": "arXiv cs.NI",
-   "origin": "check",
-   "published_at": "2026-11-18T10:43:33Z",
-   "first_seen_at": "2026-11-19T21:08:31Z",
-   "first_seen_pt": "Nov 19, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 9,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.223065
+   "rank": 0.217909
   },
   {
    "key": "arxiv:2611.13516",
@@ -1398,7 +1398,30 @@
    "score": 9,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.223049
+   "rank": 0.216059
+  },
+  {
+   "key": "arxiv:2611.24208",
+   "title": "Conditional What-If Generation for Radio Access Network Energy under Rare and Unseen Contexts",
+   "url": "https://arxiv.org/abs/2611.24208",
+   "kind": "paper",
+   "topic": "5g",
+   "topic_label": "5G",
+   "site": "arXiv cs.NI",
+   "origin": "check",
+   "published_at": "2026-11-18T10:43:33Z",
+   "first_seen_at": "2026-11-19T21:08:31Z",
+   "first_seen_pt": "Nov 19, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 9,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.212526
   },
   {
    "key": "arxiv:2611.23552",
@@ -1421,7 +1444,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.217288
+   "rank": 0.207023
   },
   {
    "key": "arxiv:2611.23101",
@@ -1444,7 +1467,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.215233
+   "rank": 0.205064
   },
   {
    "key": "arxiv:2611.20859",
@@ -1467,7 +1490,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.201952
+   "rank": 0.192411
   },
   {
    "key": "arxiv:2611.18155",
@@ -1490,7 +1513,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.175153
+   "rank": 0.166878
   },
   {
    "key": "arxiv:2611.15612",
@@ -1513,7 +1536,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.15929
+   "rank": 0.151764
   },
   {
    "key": "arxiv:2611.15520",
@@ -1536,7 +1559,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.158866
+   "rank": 0.151361
   },
   {
    "key": "arxiv:2611.14757",
@@ -1559,7 +1582,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.153501
+   "rank": 0.146249
   },
   {
    "key": "arxiv:2611.13490",
@@ -1582,7 +1605,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.147757
+   "rank": 0.140776
   },
   {
    "key": "arxiv:2611.13238",
@@ -1605,7 +1628,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.145958
+   "rank": 0.139062
   },
   {
    "key": "arxiv:2611.11372",
@@ -1628,7 +1651,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.136741
+   "rank": 0.130281
   },
   {
    "key": "arxiv:2611.09735",
@@ -1651,7 +1674,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.124792
+   "rank": 0.118896
   },
   {
    "key": "arxiv:2611.09544",
@@ -1674,7 +1697,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.124205
+   "rank": 0.118337
   },
   {
    "key": "arxiv:2611.09019",
@@ -1697,7 +1720,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.121902
+   "rank": 0.116143
   },
   {
    "key": "arxiv:2611.08707",
@@ -1720,7 +1743,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.119717
+   "rank": 0.114061
   },
   {
    "key": "arxiv:2611.08400",
@@ -1743,7 +1766,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.119012
+   "rank": 0.11339
   },
   {
    "key": "arxiv:2611.07685",
@@ -1766,7 +1789,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.116826
+   "rank": 0.111307
   },
   {
    "key": "arxiv:2611.07068",
@@ -1789,7 +1812,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.113551
+   "rank": 0.108186
   },
   {
    "key": "arxiv:2611.06236",
@@ -1812,7 +1835,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.1113
+   "rank": 0.106042
   },
   {
    "key": "arxiv:2611.06225",
@@ -1835,7 +1858,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.111269
+   "rank": 0.106012
   },
   {
    "key": "arxiv:2611.02038",
@@ -1858,7 +1881,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.0973
+   "rank": 0.092704
   },
   {
    "key": "arxiv:2611.00869",
@@ -1881,7 +1904,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.091771
+   "rank": 0.087436
   },
   {
    "key": "arxiv:2611.00697",
@@ -1904,7 +1927,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.090755
+   "rank": 0.086467
   },
   {
    "key": "arxiv:2611.00625",
@@ -1927,7 +1950,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.090384
+   "rank": 0.086114
   },
   {
    "key": "arxiv:2610.36602",
@@ -1950,7 +1973,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.074033
+   "rank": 0.070535
   },
   {
    "key": "arxiv:2610.37435",
@@ -1974,7 +1997,7 @@
    "score": null,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.073413
+   "rank": 0.069945
   },
   {
    "key": "arxiv:2605.27005",
@@ -1997,7 +2020,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 3.6e-05
+   "rank": 3.4e-05
   },
   {
    "key": "hn:27946947",
@@ -2020,7 +2043,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": 117,
-   "rank": 0.602085
+   "rank": 0.597262
   },
   {
    "key": "hn:49036136",
@@ -2043,7 +2066,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": 11,
-   "rank": 0.269879
+   "rank": 0.269848
   },
   {
    "key": "url:998e53dd2f62b6e7",
@@ -2066,7 +2089,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102087
+   "rank": 0.097264
   },
   {
    "key": "yt:aFQP0l61WAc",
@@ -2089,7 +2112,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.991319
+   "rank": 0.944485
   },
   {
    "key": "yt:ccmVJ3HRvGI",
@@ -2112,7 +2135,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.981482
+   "rank": 0.935113
   },
   {
    "key": "yt:ETXPjQZ_E9I",
@@ -2127,7 +2150,7 @@
    "first_seen_at": "2026-12-17T18:11:17Z",
    "first_seen_pt": "Dec 17, 2026",
    "is_new": true,
-   "new_today": true,
+   "new_today": false,
    "discussion_url": null,
    "sources": [
     "youtube"
@@ -2135,7 +2158,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.927992
+   "rank": 0.88415
   },
   {
    "key": "yt:QE-vDT9-_-o",
@@ -2158,7 +2181,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.887794
+   "rank": 0.845851
   },
   {
    "key": "yt:NSdvOoAHM_Y",
@@ -2181,7 +2204,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.85165
+   "rank": 0.811415
   },
   {
    "key": "yt:ezR675Pgtok",
@@ -2204,7 +2227,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.812512
+   "rank": 0.774126
   },
   {
    "key": "yt:dwkq9iRj8VY",
@@ -2227,7 +2250,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.735839
+   "rank": 0.701075
   },
   {
    "key": "yt:LLPIQ3GTtPQ",
@@ -2250,7 +2273,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.700797
+   "rank": 0.667689
   },
   {
    "key": "yt:viSxfGunFjI",
@@ -2273,7 +2296,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.628912
+   "rank": 0.599199
   },
   {
    "key": "yt:JpjfceBYOHo",
@@ -2296,7 +2319,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.574632
+   "rank": 0.547484
   },
   {
    "key": "yt:-1ikFxT9V2A",
@@ -2319,7 +2342,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.520458
+   "rank": 0.49587
   },
   {
    "key": "yt:AZCfAZZQmXE",
@@ -2342,7 +2365,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.516165
+   "rank": 0.491779
   },
   {
    "key": "yt:jCynypzc8xY",
@@ -2365,7 +2388,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.495576
+   "rank": 0.472163
   },
   {
    "key": "yt:VRsQRPzKBZM",
@@ -2388,7 +2411,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.469629
+   "rank": 0.447442
   },
   {
    "key": "yt:EkgEiYHKpvg",
@@ -2411,7 +2434,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.44439
+   "rank": 0.423395
   },
   {
    "key": "yt:yKd1BzF7McM",
@@ -2434,7 +2457,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.406325
+   "rank": 0.387128
   },
   {
    "key": "yt:e08SDszWyFY",
@@ -2457,7 +2480,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.384128
+   "rank": 0.36598
   },
   {
    "key": "yt:06JPlPqmOgY",
@@ -2480,7 +2503,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.367765
+   "rank": 0.350391
   },
   {
    "key": "yt:25tRy_lyVho",
@@ -2503,7 +2526,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.346576
+   "rank": 0.330203
   },
   {
    "key": "yt:td3leu4MFyQ",
@@ -2526,7 +2549,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.314033
+   "rank": 0.299197
   },
   {
    "key": "yt:zNXgByVl_bw",
@@ -2549,7 +2572,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.311438
+   "rank": 0.296724
   },
   {
    "key": "yt:lcoYZEIr1XA",
@@ -2572,7 +2595,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.296801
+   "rank": 0.282779
   },
   {
    "key": "yt:DSMu-wB8j9o",
@@ -2595,7 +2618,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.271247
+   "rank": 0.258432
   },
   {
    "key": "yt:K9Frxuxn2MQ",
@@ -2618,7 +2641,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.260184
+   "rank": 0.247892
   },
   {
    "key": "yt:ugRNDpgsmCk",
@@ -2641,7 +2664,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.248468
+   "rank": 0.236729
   },
   {
    "key": "yt:pZGO9qsBZZU",
@@ -2664,7 +2687,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.231516
+   "rank": 0.220578
   },
   {
    "key": "yt:Dmi5IJ_nVyk",
@@ -2687,7 +2710,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.211575
+   "rank": 0.20158
   },
   {
    "key": "yt:HlU3etu5Em8",
@@ -2710,7 +2733,7 @@
    "score": 13,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.209555
+   "rank": 0.199655
   },
   {
    "key": "yt:uuSU4towShE",
@@ -2733,7 +2756,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.20313
+   "rank": 0.193533
   },
   {
    "key": "yt:73BZ9TmPxpI",
@@ -2756,7 +2779,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.192753
+   "rank": 0.183647
   },
   {
    "key": "yt:I9s8VgSYUHc",
@@ -2779,7 +2802,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.18387
+   "rank": 0.175184
   },
   {
    "key": "yt:X1GxGredL-A",
@@ -2802,7 +2825,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.175121
+   "rank": 0.166847
   },
   {
    "key": "yt:CT2zagq1diw",
@@ -2825,7 +2848,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.1747
+   "rank": 0.166447
   },
   {
    "key": "yt:VJTdjSVPu00",
@@ -2848,7 +2871,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.158801
+   "rank": 0.151299
   },
   {
    "key": "yt:N94YrXSOqO0",
@@ -2871,7 +2894,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.148888
+   "rank": 0.141854
   },
   {
    "key": "yt:jH_F6PlJLhg",
@@ -2894,7 +2917,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.143609
+   "rank": 0.136824
   },
   {
    "key": "yt:aeI7gkrq5c4",
@@ -2917,7 +2940,7 @@
    "score": 11,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.141611
+   "rank": 0.134921
   },
   {
    "key": "yt:e-dxLPYZdOg",
@@ -2940,7 +2963,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.13011
+   "rank": 0.123963
   },
   {
    "key": "yt:dyh_AgpjDy8",
@@ -2963,7 +2986,7 @@
    "score": 11,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.123466
+   "rank": 0.117633
   },
   {
    "key": "yt:wm-QTUe7FTE",
@@ -2986,7 +3009,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.123321
+   "rank": 0.117494
   },
   {
    "key": "yt:JcLRf1eI4Vw",
@@ -3009,7 +3032,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.115639
+   "rank": 0.110175
   },
   {
    "key": "yt:6nV-y4U2nSo",
@@ -3032,7 +3055,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.105882
+   "rank": 0.10088
   },
   {
    "key": "yt:JRXTXmm6PAE",
@@ -3055,7 +3078,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.105882
+   "rank": 0.10088
   },
   {
    "key": "yt:As5Ti4MIxrw",
@@ -3078,7 +3101,7 @@
    "score": 11,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.10585
+   "rank": 0.10085
   },
   {
    "key": "url:6f7dea331795c2b0",
@@ -3101,7 +3124,7 @@
    "score": 11,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102093
+   "rank": 0.09727
   },
   {
    "key": "yt:9wSUqX3x6CE",
@@ -3124,7 +3147,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102087
+   "rank": 0.097264
   },
   {
    "key": "url:34c12b14a9ec9614",
@@ -3147,7 +3170,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "url:3816839244218fa3",
@@ -3171,7 +3194,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:70BOKA0PmdE",
@@ -3194,7 +3217,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:Bayghex4RD0",
@@ -3217,7 +3240,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:FgSmj3rjCsQ",
@@ -3240,7 +3263,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:K4SUb2YywSw",
@@ -3263,7 +3286,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:KE9CFHA_te4",
@@ -3286,7 +3309,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:VA95nQOVAtY",
@@ -3309,7 +3332,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:W-t_xVumcCY",
@@ -3332,7 +3355,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:_lNV28z7wIQ",
@@ -3355,7 +3378,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:IP56Fy4VGCk",
@@ -3378,7 +3401,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.061989
+   "rank": 0.059061
   },
   {
    "key": "yt:w6waxD3dZoE",
@@ -3401,7 +3424,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.052788
+   "rank": 0.050294
   },
   {
    "key": "yt:JXj3l_XW5-U",
@@ -3424,7 +3447,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 7.9e-05
+   "rank": 7.5e-05
   },
   {
    "key": "yt:mT5q_9uz9rM",
@@ -3470,7 +3493,7 @@
    "score": 7,
    "citation_count": 3,
    "comment_count": null,
-   "rank": 1.081567
+   "rank": 1.037565
   },
   {
    "key": "arxiv:2612.27621",
@@ -3493,7 +3516,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.914958
+   "rank": 0.871732
   },
   {
    "key": "arxiv:2612.26824",
@@ -3508,15 +3531,15 @@
    "first_seen_at": "2026-12-17T18:11:17Z",
    "first_seen_pt": "Dec 17, 2026",
    "is_new": true,
-   "new_today": true,
+   "new_today": false,
    "discussion_url": null,
    "sources": [
     "arxiv"
    ],
    "score": 11,
-   "citation_count": null,
+   "citation_count": 0,
    "comment_count": null,
-   "rank": 0.901521
+   "rank": 0.85893
   },
   {
    "key": "arxiv:2612.25798",
@@ -3531,7 +3554,7 @@
    "first_seen_at": "2026-12-17T18:11:17Z",
    "first_seen_pt": "Dec 17, 2026",
    "is_new": true,
-   "new_today": true,
+   "new_today": false,
    "discussion_url": null,
    "sources": [
     "arxiv"
@@ -3539,7 +3562,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.878232
+   "rank": 0.836741
   },
   {
    "key": "arxiv:2612.25735",
@@ -3554,7 +3577,7 @@
    "first_seen_at": "2026-12-17T18:11:17Z",
    "first_seen_pt": "Dec 17, 2026",
    "is_new": true,
-   "new_today": true,
+   "new_today": false,
    "discussion_url": null,
    "sources": [
     "arxiv"
@@ -3562,7 +3585,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.876143
+   "rank": 0.834751
   },
   {
    "key": "arxiv:2612.23574",
@@ -3585,7 +3608,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.834201
+   "rank": 0.79479
   },
   {
    "key": "arxiv:2612.22730",
@@ -3608,7 +3631,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.819295
+   "rank": 0.780588
   },
   {
    "key": "arxiv:2612.22437",
@@ -3631,7 +3654,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.815595
+   "rank": 0.777063
   },
   {
    "key": "arxiv:2612.22019",
@@ -3654,7 +3677,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.809313
+   "rank": 0.771078
   },
   {
    "key": "arxiv:2612.21902",
@@ -3677,7 +3700,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.807402
+   "rank": 0.769257
   },
   {
    "key": "arxiv:2612.20471",
@@ -3700,7 +3723,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.762474
+   "rank": 0.726452
   },
   {
    "key": "arxiv:2612.20463",
@@ -3723,7 +3746,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.76201
+   "rank": 0.726009
   },
   {
    "key": "arxiv:2612.20041",
@@ -3746,7 +3769,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.739068
+   "rank": 0.704152
   },
   {
    "key": "arxiv:2612.19746",
@@ -3769,7 +3792,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.728051
+   "rank": 0.693655
   },
   {
    "key": "arxiv:2612.18012",
@@ -3792,7 +3815,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.689727
+   "rank": 0.657142
   },
   {
    "key": "arxiv:2612.16766",
@@ -3815,7 +3838,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.667021
+   "rank": 0.635508
   },
   {
    "key": "arxiv:2612.16405",
@@ -3838,7 +3861,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.661084
+   "rank": 0.629852
   },
   {
    "key": "arxiv:2612.16157",
@@ -3861,7 +3884,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.656135
+   "rank": 0.625136
   },
   {
    "key": "arxiv:2612.05353",
@@ -3884,7 +3907,7 @@
    "score": 9,
    "citation_count": 4,
    "comment_count": null,
-   "rank": 0.642146
+   "rank": 0.620046
   },
   {
    "key": "arxiv:2612.14124",
@@ -3907,7 +3930,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.617856
+   "rank": 0.588666
   },
   {
    "key": "arxiv:2612.14070",
@@ -3930,7 +3953,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.615774
+   "rank": 0.586682
   },
   {
    "key": "arxiv:2612.13956",
@@ -3953,7 +3976,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.612821
+   "rank": 0.583869
   },
   {
    "key": "arxiv:2612.13473",
@@ -3976,7 +3999,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.607686
+   "rank": 0.578977
   },
   {
    "key": "arxiv:2612.12853",
@@ -3999,7 +4022,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.599613
+   "rank": 0.571285
   },
   {
    "key": "arxiv:2612.12471",
@@ -4022,7 +4045,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.593234
+   "rank": 0.565208
   },
   {
    "key": "arxiv:2612.04038",
@@ -4045,7 +4068,7 @@
    "score": 13,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.525877
+   "rank": 0.50458
   },
   {
    "key": "arxiv:2612.08981",
@@ -4068,7 +4091,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.522858
+   "rank": 0.498156
   },
   {
    "key": "arxiv:2612.08690",
@@ -4091,30 +4114,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.515286
-  },
-  {
-   "key": "arxiv:2612.08386",
-   "title": "ChirpV2X: Integrated Sensing and Communication (ISAC) with Commodity Automotive Radars",
-   "url": "https://arxiv.org/abs/2612.08386",
-   "kind": "paper",
-   "topic": "6g",
-   "topic_label": "6G",
-   "site": "arXiv cs.IT",
-   "origin": "check",
-   "published_at": "2026-12-04T22:45:55Z",
-   "first_seen_at": "2026-12-08T02:44:51Z",
-   "first_seen_pt": "Dec 7, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 9,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.504954
+   "rank": 0.490942
   },
   {
    "key": "arxiv:2612.02033",
@@ -4137,7 +4137,30 @@
    "score": 7,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.5039
+   "rank": 0.483641
+  },
+  {
+   "key": "arxiv:2612.08386",
+   "title": "ChirpV2X: Integrated Sensing and Communication (ISAC) with Commodity Automotive Radars",
+   "url": "https://arxiv.org/abs/2612.08386",
+   "kind": "paper",
+   "topic": "6g",
+   "topic_label": "6G",
+   "site": "arXiv cs.IT",
+   "origin": "check",
+   "published_at": "2026-12-04T22:45:55Z",
+   "first_seen_at": "2026-12-08T02:44:51Z",
+   "first_seen_pt": "Dec 7, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 9,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.481098
   },
   {
    "key": "arxiv:2612.07912",
@@ -4160,7 +4183,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.500321
+   "rank": 0.476684
   },
   {
    "key": "arxiv:2612.07672",
@@ -4183,7 +4206,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.497614
+   "rank": 0.474104
   },
   {
    "key": "arxiv:2612.07581",
@@ -4206,7 +4229,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.496733
+   "rank": 0.473266
   },
   {
    "key": "arxiv:2612.07030",
@@ -4229,7 +4252,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.489808
+   "rank": 0.466668
   },
   {
    "key": "arxiv:2611.40561",
@@ -4252,7 +4275,7 @@
    "score": 9,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.475815
+   "rank": 0.456884
   },
   {
    "key": "arxiv:2612.05366",
@@ -4275,7 +4298,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.467918
+   "rank": 0.445811
   },
   {
    "key": "arxiv:2612.05110",
@@ -4298,7 +4321,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.46518
+   "rank": 0.443203
   },
   {
    "key": "arxiv:2612.03602",
@@ -4321,7 +4344,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.446353
+   "rank": 0.425265
   },
   {
    "key": "arxiv:2612.03492",
@@ -4344,7 +4367,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.445134
+   "rank": 0.424104
   },
   {
    "key": "arxiv:2612.03042",
@@ -4367,7 +4390,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.439067
+   "rank": 0.418324
   },
   {
    "key": "arxiv:2612.02889",
@@ -4390,7 +4413,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.435821
+   "rank": 0.415231
   },
   {
    "key": "arxiv:2612.01107",
@@ -4413,7 +4436,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.421174
+   "rank": 0.401276
   },
   {
    "key": "arxiv:2612.00976",
@@ -4436,7 +4459,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.419647
+   "rank": 0.399821
   },
   {
    "key": "arxiv:2612.00828",
@@ -4459,7 +4482,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.418118
+   "rank": 0.398364
   },
   {
    "key": "arxiv:2612.00601",
@@ -4482,7 +4505,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.415561
+   "rank": 0.395928
   },
   {
    "key": "arxiv:2611.36456",
@@ -4505,7 +4528,7 @@
    "score": 7,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.411374
+   "rank": 0.395487
   },
   {
    "key": "arxiv:2611.41512",
@@ -4528,7 +4551,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.408642
+   "rank": 0.389336
   },
   {
    "key": "arxiv:2611.40060",
@@ -4551,53 +4574,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.392724
-  },
-  {
-   "key": "arxiv:2611.37802",
-   "title": "First-Frame Guided Target Propagation for Vision-Radar Beam Prediction in Crowded V2I",
-   "url": "https://arxiv.org/abs/2611.37802",
-   "kind": "paper",
-   "topic": "6g",
-   "topic_label": "6G",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-27T17:35:21Z",
-   "first_seen_at": "2026-12-01T03:30:37Z",
-   "first_seen_pt": "Nov 30, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 11,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.353264
-  },
-  {
-   "key": "arxiv:2611.37286",
-   "title": "Towards Deployable Learned Receivers for Non-Terrestrial Networks",
-   "url": "https://arxiv.org/abs/2611.37286",
-   "kind": "paper",
-   "topic": "6g",
-   "topic_label": "6G",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-27T11:20:43Z",
-   "first_seen_at": "2026-12-01T03:30:37Z",
-   "first_seen_pt": "Nov 30, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 11,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.348743
+   "rank": 0.37417
   },
   {
    "key": "arxiv:2610.40306",
@@ -4620,18 +4597,18 @@
    "score": 7,
    "citation_count": 10,
    "comment_count": null,
-   "rank": 0.343525
+   "rank": 0.339569
   },
   {
-   "key": "arxiv:2611.36122",
-   "title": "Multimodal LLM-Assisted Optimization for Pinching-Antennas-Enabled ISAC",
-   "url": "https://arxiv.org/abs/2611.36122",
+   "key": "arxiv:2611.37802",
+   "title": "First-Frame Guided Target Propagation for Vision-Radar Beam Prediction in Crowded V2I",
+   "url": "https://arxiv.org/abs/2611.37802",
    "kind": "paper",
    "topic": "6g",
    "topic_label": "6G",
    "site": "arXiv eess.SP",
    "origin": "check",
-   "published_at": "2026-11-26T14:05:46Z",
+   "published_at": "2026-11-27T17:35:21Z",
    "first_seen_at": "2026-12-01T03:30:37Z",
    "first_seen_pt": "Nov 30, 2026",
    "is_new": false,
@@ -4640,44 +4617,21 @@
    "sources": [
     "arxiv"
    ],
-   "score": 13,
+   "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.333786
+   "rank": 0.336575
   },
   {
-   "key": "arxiv:2611.35834",
-   "title": "Digital Twin for Intent-Based Orchestration in 6G",
-   "url": "https://arxiv.org/abs/2611.35834",
-   "kind": "paper",
-   "topic": "6g",
-   "topic_label": "6G",
-   "site": "arXiv cs.NI",
-   "origin": "check",
-   "published_at": "2026-11-26T09:52:06Z",
-   "first_seen_at": "2026-12-01T03:30:37Z",
-   "first_seen_pt": "Nov 30, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 7,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.330887
-  },
-  {
-   "key": "arxiv:2611.35817",
-   "title": "Payload-Based Sensing for Beam Management: Experimental Validation on a mmWave Testbed",
-   "url": "https://arxiv.org/abs/2611.35817",
+   "key": "arxiv:2611.37286",
+   "title": "Towards Deployable Learned Receivers for Non-Terrestrial Networks",
+   "url": "https://arxiv.org/abs/2611.37286",
    "kind": "paper",
    "topic": "6g",
    "topic_label": "6G",
    "site": "arXiv eess.SP",
    "origin": "check",
-   "published_at": "2026-11-26T09:36:12Z",
+   "published_at": "2026-11-27T11:20:43Z",
    "first_seen_at": "2026-12-01T03:30:37Z",
    "first_seen_pt": "Nov 30, 2026",
    "is_new": false,
@@ -4686,10 +4640,10 @@
    "sources": [
     "arxiv"
    ],
-   "score": 15,
+   "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.330707
+   "rank": 0.332267
   },
   {
    "key": "arxiv:2611.11218",
@@ -4712,7 +4666,76 @@
    "score": 7,
    "citation_count": 5,
    "comment_count": null,
-   "rank": 0.329356
+   "rank": 0.322967
+  },
+  {
+   "key": "arxiv:2611.36122",
+   "title": "Multimodal LLM-Assisted Optimization for Pinching-Antennas-Enabled ISAC",
+   "url": "https://arxiv.org/abs/2611.36122",
+   "kind": "paper",
+   "topic": "6g",
+   "topic_label": "6G",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-26T14:05:46Z",
+   "first_seen_at": "2026-12-01T03:30:37Z",
+   "first_seen_pt": "Nov 30, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 13,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.318016
+  },
+  {
+   "key": "arxiv:2611.35834",
+   "title": "Digital Twin for Intent-Based Orchestration in 6G",
+   "url": "https://arxiv.org/abs/2611.35834",
+   "kind": "paper",
+   "topic": "6g",
+   "topic_label": "6G",
+   "site": "arXiv cs.NI",
+   "origin": "check",
+   "published_at": "2026-11-26T09:52:06Z",
+   "first_seen_at": "2026-12-01T03:30:37Z",
+   "first_seen_pt": "Nov 30, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 7,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.315255
+  },
+  {
+   "key": "arxiv:2611.35817",
+   "title": "Payload-Based Sensing for Beam Management: Experimental Validation on a mmWave Testbed",
+   "url": "https://arxiv.org/abs/2611.35817",
+   "kind": "paper",
+   "topic": "6g",
+   "topic_label": "6G",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-26T09:36:12Z",
+   "first_seen_at": "2026-12-01T03:30:37Z",
+   "first_seen_pt": "Nov 30, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 15,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.315083
   },
   {
    "key": "arxiv:2611.33517",
@@ -4735,7 +4758,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.307789
+   "rank": 0.293248
   },
   {
    "key": "arxiv:2611.32105",
@@ -4758,7 +4781,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.298178
+   "rank": 0.284091
   },
   {
    "key": "arxiv:2611.30221",
@@ -4781,7 +4804,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.284044
+   "rank": 0.270625
   },
   {
    "key": "arxiv:2611.29842",
@@ -4804,7 +4827,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.279406
+   "rank": 0.266205
   },
   {
    "key": "arxiv:2611.20474",
@@ -4827,7 +4850,7 @@
    "score": 13,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.2742
+   "rank": 0.264794
   },
   {
    "key": "arxiv:2611.29496",
@@ -4850,7 +4873,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.273811
+   "rank": 0.260875
   },
   {
    "key": "arxiv:2611.29282",
@@ -4873,7 +4896,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.269937
+   "rank": 0.257184
   },
   {
    "key": "arxiv:2611.29176",
@@ -4896,7 +4919,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.267736
+   "rank": 0.255087
   },
   {
    "key": "arxiv:2611.17826",
@@ -4919,7 +4942,7 @@
    "score": 7,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.247923
+   "rank": 0.239758
   },
   {
    "key": "arxiv:2611.27503",
@@ -4942,7 +4965,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.246857
+   "rank": 0.235194
   },
   {
    "key": "arxiv:2611.27346",
@@ -4965,7 +4988,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.245585
+   "rank": 0.233983
   },
   {
    "key": "arxiv:2611.26068",
@@ -4988,7 +5011,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.235592
+   "rank": 0.224462
   },
   {
    "key": "arxiv:2611.25984",
@@ -5011,7 +5034,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.235061
+   "rank": 0.223956
   },
   {
    "key": "arxiv:2611.25206",
@@ -5034,7 +5057,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.228081
+   "rank": 0.217306
   },
   {
    "key": "arxiv:2611.24271",
@@ -5057,7 +5080,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.223581
+   "rank": 0.213018
   },
   {
    "key": "arxiv:2611.23724",
@@ -5080,7 +5103,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.219315
+   "rank": 0.208954
   },
   {
    "key": "arxiv:2611.21494",
@@ -5103,7 +5126,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.205083
+   "rank": 0.195395
   },
   {
    "key": "arxiv:2611.20925",
@@ -5126,7 +5149,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.202401
+   "rank": 0.192838
   },
   {
    "key": "arxiv:2611.20665",
@@ -5149,7 +5172,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.200681
+   "rank": 0.1912
   },
   {
    "key": "arxiv:2611.20439",
@@ -5172,76 +5195,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.198899
-  },
-  {
-   "key": "arxiv:2611.06227",
-   "title": "Ambiguity Elimination via Successive Estimation in ISAC Systems with Reference Signals",
-   "url": "https://arxiv.org/abs/2611.06227",
-   "kind": "paper",
-   "topic": "6g",
-   "topic_label": "6G",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-04T09:35:29Z",
-   "first_seen_at": "2026-11-05T20:27:03Z",
-   "first_seen_pt": "Nov 5, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 13,
-   "citation_count": 1,
-   "comment_count": null,
-   "rank": 0.186367
-  },
-  {
-   "key": "arxiv:2611.06164",
-   "title": "Sensing the Variation of Wireless Propagation Environment Based on Channel Knowledge Map",
-   "url": "https://arxiv.org/abs/2611.06164",
-   "kind": "paper",
-   "topic": "6g",
-   "topic_label": "6G",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-04T08:46:58Z",
-   "first_seen_at": "2026-11-05T20:27:03Z",
-   "first_seen_pt": "Nov 5, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 9,
-   "citation_count": 1,
-   "comment_count": null,
-   "rank": 0.186182
-  },
-  {
-   "key": "arxiv:2611.06023",
-   "title": "Vertical Segmented Waveguide-Enabled Pinching Antenna (V-SWAN)-Assisted EDMA-NOMA Integrated Sensing and Communication Systems",
-   "url": "https://arxiv.org/abs/2611.06023",
-   "kind": "paper",
-   "topic": "6g",
-   "topic_label": "6G",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-04T06:25:55Z",
-   "first_seen_at": "2026-11-05T20:27:03Z",
-   "first_seen_pt": "Nov 5, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 7,
-   "citation_count": 1,
-   "comment_count": null,
-   "rank": 0.185644
+   "rank": 0.189502
   },
   {
    "key": "arxiv:2610.16184",
@@ -5264,20 +5218,43 @@
    "score": null,
    "citation_count": 3,
    "comment_count": null,
-   "rank": 0.185124
+   "rank": 0.183474
   },
   {
-   "key": "arxiv:2611.19309",
-   "title": "Active-Element Configuration for Energy-Efficient Secure Near-Field ISAC With Hybrid RISs",
-   "url": "https://arxiv.org/abs/2611.19309",
+   "key": "arxiv:2611.06227",
+   "title": "Ambiguity Elimination via Successive Estimation in ISAC Systems with Reference Signals",
+   "url": "https://arxiv.org/abs/2611.06227",
    "kind": "paper",
    "topic": "6g",
    "topic_label": "6G",
    "site": "arXiv eess.SP",
    "origin": "check",
-   "published_at": "2026-11-14T10:11:33Z",
-   "first_seen_at": "2026-11-17T21:28:46Z",
-   "first_seen_pt": "Nov 17, 2026",
+   "published_at": "2026-11-04T09:35:29Z",
+   "first_seen_at": "2026-11-05T20:27:03Z",
+   "first_seen_pt": "Nov 5, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 13,
+   "citation_count": 1,
+   "comment_count": null,
+   "rank": 0.18111
+  },
+  {
+   "key": "arxiv:2611.06164",
+   "title": "Sensing the Variation of Wireless Propagation Environment Based on Channel Knowledge Map",
+   "url": "https://arxiv.org/abs/2611.06164",
+   "kind": "paper",
+   "topic": "6g",
+   "topic_label": "6G",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-04T08:46:58Z",
+   "first_seen_at": "2026-11-05T20:27:03Z",
+   "first_seen_pt": "Nov 5, 2026",
    "is_new": false,
    "new_today": false,
    "discussion_url": null,
@@ -5285,9 +5262,32 @@
     "arxiv"
    ],
    "score": 9,
-   "citation_count": 0,
+   "citation_count": 1,
    "comment_count": null,
-   "rank": 0.182787
+   "rank": 0.180933
+  },
+  {
+   "key": "arxiv:2611.06023",
+   "title": "Vertical Segmented Waveguide-Enabled Pinching Antenna (V-SWAN)-Assisted EDMA-NOMA Integrated Sensing and Communication Systems",
+   "url": "https://arxiv.org/abs/2611.06023",
+   "kind": "paper",
+   "topic": "6g",
+   "topic_label": "6G",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-04T06:25:55Z",
+   "first_seen_at": "2026-11-05T20:27:03Z",
+   "first_seen_pt": "Nov 5, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 7,
+   "citation_count": 1,
+   "comment_count": null,
+   "rank": 0.180421
   },
   {
    "key": "arxiv:2611.05052",
@@ -5310,7 +5310,30 @@
    "score": 9,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.182249
+   "rank": 0.177186
+  },
+  {
+   "key": "arxiv:2611.19309",
+   "title": "Active-Element Configuration for Energy-Efficient Secure Near-Field ISAC With Hybrid RISs",
+   "url": "https://arxiv.org/abs/2611.19309",
+   "kind": "paper",
+   "topic": "6g",
+   "topic_label": "6G",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-14T10:11:33Z",
+   "first_seen_at": "2026-11-17T21:28:46Z",
+   "first_seen_pt": "Nov 17, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 9,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.174151
   },
   {
    "key": "arxiv:2611.19231",
@@ -5333,30 +5356,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.181916
-  },
-  {
-   "key": "arxiv:2611.19178",
-   "title": "Joint Movable Antenna Positioning and Precoding for ISAC via a Two-Timescale Model-Based GNN",
-   "url": "https://arxiv.org/abs/2611.19178",
-   "kind": "paper",
-   "topic": "6g",
-   "topic_label": "6G",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-14T05:54:17Z",
-   "first_seen_at": "2026-11-17T21:28:46Z",
-   "first_seen_pt": "Nov 17, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 11,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.181177
+   "rank": 0.173321
   },
   {
    "key": "arxiv:2611.03771",
@@ -5379,30 +5379,30 @@
    "score": 15,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.177516
+   "rank": 0.172677
   },
   {
-   "key": "arxiv:2611.18196",
-   "title": "Movable Antenna-Aided ISAC: A Time- and Frequency-Division Framework",
-   "url": "https://arxiv.org/abs/2611.18196",
+   "key": "arxiv:2611.19178",
+   "title": "Joint Movable Antenna Positioning and Precoding for ISAC via a Two-Timescale Model-Based GNN",
+   "url": "https://arxiv.org/abs/2611.19178",
    "kind": "paper",
    "topic": "6g",
    "topic_label": "6G",
-   "site": "arXiv cs.IT",
+   "site": "arXiv eess.SP",
    "origin": "check",
-   "published_at": "2026-11-13T14:03:35Z",
-   "first_seen_at": "2026-11-16T22:42:26Z",
-   "first_seen_pt": "Nov 16, 2026",
+   "published_at": "2026-11-14T05:54:17Z",
+   "first_seen_at": "2026-11-17T21:28:46Z",
+   "first_seen_pt": "Nov 17, 2026",
    "is_new": false,
    "new_today": false,
    "discussion_url": null,
    "sources": [
     "arxiv"
    ],
-   "score": 7,
+   "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.175351
+   "rank": 0.172618
   },
   {
    "key": "arxiv:2611.02350",
@@ -5425,7 +5425,7 @@
    "score": 13,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.17409
+   "rank": 0.169413
   },
   {
    "key": "arxiv:2611.02157",
@@ -5448,7 +5448,30 @@
    "score": 9,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.173048
+   "rank": 0.16842
+  },
+  {
+   "key": "arxiv:2611.18196",
+   "title": "Movable Antenna-Aided ISAC: A Time- and Frequency-Division Framework",
+   "url": "https://arxiv.org/abs/2611.18196",
+   "kind": "paper",
+   "topic": "6g",
+   "topic_label": "6G",
+   "site": "arXiv cs.IT",
+   "origin": "check",
+   "published_at": "2026-11-13T14:03:35Z",
+   "first_seen_at": "2026-11-16T22:42:26Z",
+   "first_seen_pt": "Nov 16, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 7,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.167066
   },
   {
    "key": "arxiv:2611.16878",
@@ -5471,7 +5494,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.167104
+   "rank": 0.159209
   },
   {
    "key": "arxiv:2611.16851",
@@ -5494,7 +5517,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.16701
+   "rank": 0.15912
   },
   {
    "key": "arxiv:2611.16624",
@@ -5517,7 +5540,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.165826
+   "rank": 0.157992
   },
   {
    "key": "arxiv:2610.41382",
@@ -5540,7 +5563,7 @@
    "score": 7,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.161643
+   "rank": 0.157554
   },
   {
    "key": "arxiv:2611.15674",
@@ -5563,7 +5586,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.159543
+   "rank": 0.152005
   },
   {
    "key": "arxiv:2611.14696",
@@ -5586,7 +5609,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.153018
+   "rank": 0.145789
   },
   {
    "key": "arxiv:2611.14250",
@@ -5609,7 +5632,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.151754
+   "rank": 0.144584
   },
   {
    "key": "arxiv:2611.12425",
@@ -5632,7 +5655,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.143784
+   "rank": 0.136991
   },
   {
    "key": "arxiv:2611.12391",
@@ -5655,7 +5678,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.143678
+   "rank": 0.13689
   },
   {
    "key": "arxiv:2611.12082",
@@ -5678,7 +5701,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.142351
+   "rank": 0.135626
   },
   {
    "key": "arxiv:2611.11956",
@@ -5701,7 +5724,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.141571
+   "rank": 0.134883
   },
   {
    "key": "arxiv:2611.11206",
@@ -5724,7 +5747,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.135111
+   "rank": 0.128728
   },
   {
    "key": "arxiv:2611.11097",
@@ -5747,7 +5770,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.133931
+   "rank": 0.127603
   },
   {
    "key": "arxiv:2611.10516",
@@ -5770,7 +5793,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.128261
+   "rank": 0.122201
   },
   {
    "key": "arxiv:2611.10355",
@@ -5793,7 +5816,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.126715
+   "rank": 0.120729
   },
   {
    "key": "arxiv:2611.09435",
@@ -5816,7 +5839,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.123746
+   "rank": 0.1179
   },
   {
    "key": "arxiv:2611.09079",
@@ -5839,7 +5862,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.12223
+   "rank": 0.116455
   },
   {
    "key": "arxiv:2611.08987",
@@ -5862,99 +5885,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.121686
-  },
-  {
-   "key": "arxiv:2611.08850",
-   "title": "Stochastic High-Resolution Parameter-Based Channel Modeling for Sub-Terahertz Outdoor Device-to-Device Propagation at 145 GHz",
-   "url": "https://arxiv.org/abs/2611.08850",
-   "kind": "paper",
-   "topic": "6g",
-   "topic_label": "6G",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-06T01:14:40Z",
-   "first_seen_at": "2026-11-09T22:50:53Z",
-   "first_seen_pt": "Nov 9, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 11,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.120757
-  },
-  {
-   "key": "arxiv:2611.08809",
-   "title": "Sensing-Based Communication: A Non-Orthogonal Passive Reflection Framework for ISAC",
-   "url": "https://arxiv.org/abs/2611.08809",
-   "kind": "paper",
-   "topic": "6g",
-   "topic_label": "6G",
-   "site": "arXiv cs.IT",
-   "origin": "check",
-   "published_at": "2026-11-06T00:02:38Z",
-   "first_seen_at": "2026-11-09T22:50:53Z",
-   "first_seen_pt": "Nov 9, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 11,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.120458
-  },
-  {
-   "key": "arxiv:2611.08658",
-   "title": "Physical Sensing Verification for Cognitive ISAC against UAV Spoofing via Digital Twins",
-   "url": "https://arxiv.org/abs/2611.08658",
-   "kind": "paper",
-   "topic": "6g",
-   "topic_label": "6G",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-05T20:07:33Z",
-   "first_seen_at": "2026-11-09T22:50:53Z",
-   "first_seen_pt": "Nov 9, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 13,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.119488
-  },
-  {
-   "key": "arxiv:2611.08331",
-   "title": "Electromagnetically Consistent Monostatic ISAC Beamforming: Mutual Coupling, Active Mismatch and Tx-Rx Leakage in Compact Dipole Arrays",
-   "url": "https://arxiv.org/abs/2611.08331",
-   "kind": "paper",
-   "topic": "6g",
-   "topic_label": "6G",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-05T17:21:25Z",
-   "first_seen_at": "2026-11-06T19:49:39Z",
-   "first_seen_pt": "Nov 6, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 11,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.118808
+   "rank": 0.115937
   },
   {
    "key": "arxiv:2610.22995",
@@ -5977,7 +5908,99 @@
    "score": null,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.11768
+   "rank": 0.115668
+  },
+  {
+   "key": "arxiv:2611.08850",
+   "title": "Stochastic High-Resolution Parameter-Based Channel Modeling for Sub-Terahertz Outdoor Device-to-Device Propagation at 145 GHz",
+   "url": "https://arxiv.org/abs/2611.08850",
+   "kind": "paper",
+   "topic": "6g",
+   "topic_label": "6G",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-06T01:14:40Z",
+   "first_seen_at": "2026-11-09T22:50:53Z",
+   "first_seen_pt": "Nov 9, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 11,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.115052
+  },
+  {
+   "key": "arxiv:2611.08809",
+   "title": "Sensing-Based Communication: A Non-Orthogonal Passive Reflection Framework for ISAC",
+   "url": "https://arxiv.org/abs/2611.08809",
+   "kind": "paper",
+   "topic": "6g",
+   "topic_label": "6G",
+   "site": "arXiv cs.IT",
+   "origin": "check",
+   "published_at": "2026-11-06T00:02:38Z",
+   "first_seen_at": "2026-11-09T22:50:53Z",
+   "first_seen_pt": "Nov 9, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 11,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.114767
+  },
+  {
+   "key": "arxiv:2611.08658",
+   "title": "Physical Sensing Verification for Cognitive ISAC against UAV Spoofing via Digital Twins",
+   "url": "https://arxiv.org/abs/2611.08658",
+   "kind": "paper",
+   "topic": "6g",
+   "topic_label": "6G",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-05T20:07:33Z",
+   "first_seen_at": "2026-11-09T22:50:53Z",
+   "first_seen_pt": "Nov 9, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 13,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.113843
+  },
+  {
+   "key": "arxiv:2611.08331",
+   "title": "Electromagnetically Consistent Monostatic ISAC Beamforming: Mutual Coupling, Active Mismatch and Tx-Rx Leakage in Compact Dipole Arrays",
+   "url": "https://arxiv.org/abs/2611.08331",
+   "kind": "paper",
+   "topic": "6g",
+   "topic_label": "6G",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-05T17:21:25Z",
+   "first_seen_at": "2026-11-06T19:49:39Z",
+   "first_seen_pt": "Nov 6, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 11,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.113195
   },
   {
    "key": "arxiv:2611.07803",
@@ -6000,7 +6023,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.117206
+   "rank": 0.111669
   },
   {
    "key": "arxiv:2611.07577",
@@ -6023,7 +6046,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.116414
+   "rank": 0.110914
   },
   {
    "key": "arxiv:2611.07277",
@@ -6046,7 +6069,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.114843
+   "rank": 0.109417
   },
   {
    "key": "arxiv:2611.07250",
@@ -6069,7 +6092,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.114621
+   "rank": 0.109206
   },
   {
    "key": "arxiv:2611.06805",
@@ -6092,7 +6115,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.113067
+   "rank": 0.107725
   },
   {
    "key": "arxiv:2611.05550",
@@ -6115,7 +6138,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.108138
+   "rank": 0.103029
   },
   {
    "key": "arxiv:2611.05165",
@@ -6138,7 +6161,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.107441
+   "rank": 0.102365
   },
   {
    "key": "arxiv:2611.04798",
@@ -6161,7 +6184,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.10655
+   "rank": 0.101516
   },
   {
    "key": "arxiv:2611.04592",
@@ -6184,7 +6207,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.105945
+   "rank": 0.10094
   },
   {
    "key": "arxiv:2611.04128",
@@ -6207,7 +6230,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.10407
+   "rank": 0.099154
   },
   {
    "key": "arxiv:2611.04125",
@@ -6230,7 +6253,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.104044
+   "rank": 0.099129
   },
   {
    "key": "arxiv:2611.03869",
@@ -6253,7 +6276,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.102898
+   "rank": 0.098036
   },
   {
    "key": "arxiv:2611.03816",
@@ -6276,7 +6299,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.102758
+   "rank": 0.097903
   },
   {
    "key": "arxiv:2611.03054",
@@ -6299,7 +6322,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.101453
+   "rank": 0.09666
   },
   {
    "key": "arxiv:2611.02913",
@@ -6322,7 +6345,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.10102
+   "rank": 0.096247
   },
   {
    "key": "arxiv:2611.02783",
@@ -6345,7 +6368,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.100661
+   "rank": 0.095905
   },
   {
    "key": "arxiv:2611.01521",
@@ -6368,7 +6391,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.094793
+   "rank": 0.090314
   },
   {
    "key": "arxiv:2611.01491",
@@ -6391,7 +6414,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.094694
+   "rank": 0.09022
   },
   {
    "key": "arxiv:2611.01470",
@@ -6414,7 +6437,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.094611
+   "rank": 0.090141
   },
   {
    "key": "arxiv:2611.01400",
@@ -6437,7 +6460,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.094256
+   "rank": 0.089803
   },
   {
    "key": "arxiv:2611.01382",
@@ -6460,7 +6483,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.094173
+   "rank": 0.089723
   },
   {
    "key": "arxiv:2611.01264",
@@ -6483,7 +6506,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.093464
+   "rank": 0.089049
   },
   {
    "key": "arxiv:2611.01164",
@@ -6506,7 +6529,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.092875
+   "rank": 0.088488
   },
   {
    "key": "arxiv:2611.00453",
@@ -6529,7 +6552,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.089345
+   "rank": 0.085124
   },
   {
    "key": "arxiv:2611.00439",
@@ -6552,7 +6575,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.089267
+   "rank": 0.08505
   },
   {
    "key": "arxiv:2611.00426",
@@ -6575,7 +6598,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.089181
+   "rank": 0.084968
   },
   {
    "key": "arxiv:2610.41744",
@@ -6598,7 +6621,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.087635
+   "rank": 0.083494
   },
   {
    "key": "arxiv:2610.41380",
@@ -6621,7 +6644,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.086542
+   "rank": 0.082454
   },
   {
    "key": "arxiv:2610.41144",
@@ -6644,7 +6667,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.085535
+   "rank": 0.081494
   },
   {
    "key": "arxiv:2610.40586",
@@ -6667,7 +6690,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.084084
+   "rank": 0.080111
   },
   {
    "key": "arxiv:2610.38772",
@@ -6690,7 +6713,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.080353
+   "rank": 0.076557
   },
   {
    "key": "arxiv:2610.38395",
@@ -6713,7 +6736,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.078366
+   "rank": 0.074664
   },
   {
    "key": "arxiv:2610.37480",
@@ -6736,7 +6759,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.075896
+   "rank": 0.07231
   },
   {
    "key": "arxiv:2610.36351",
@@ -6759,7 +6782,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.073154
+   "rank": 0.069698
   },
   {
    "key": "arxiv:2610.36147",
@@ -6782,7 +6805,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.072638
+   "rank": 0.069206
   },
   {
    "key": "arxiv:2610.35649",
@@ -6805,7 +6828,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.072201
+   "rank": 0.06879
   },
   {
    "key": "arxiv:2608.22918",
@@ -6828,7 +6851,7 @@
    "score": null,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.003088
+   "rank": 0.002942
   },
   {
    "key": "url:b8cbcafed4312bc5",
@@ -6851,7 +6874,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.84879
+   "rank": 0.808689
   },
   {
    "key": "url:e2527d02df660db4",
@@ -6874,7 +6897,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.153068
+   "rank": 0.145836
   },
   {
    "key": "url:c1bfdf47d26ae2d9",
@@ -6898,7 +6921,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "url:c9d1568cdfafb3c9",
@@ -6921,7 +6944,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "url:505213431148cc14",
@@ -6944,7 +6967,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.884164
+   "rank": 0.842392
   },
   {
    "key": "url:5d0b06f6daf2c483",
@@ -6958,7 +6981,7 @@
    "published_at": null,
    "first_seen_at": "2026-12-12T06:19:22Z",
    "first_seen_pt": "Dec 11, 2026",
-   "is_new": true,
+   "is_new": false,
    "new_today": false,
    "discussion_url": null,
    "sources": [
@@ -6967,7 +6990,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.725334
+   "rank": 0.691066
   },
   {
    "key": "url:f184dab76e84d3b3",
@@ -6981,7 +7004,7 @@
    "published_at": null,
    "first_seen_at": "2026-12-12T06:19:22Z",
    "first_seen_pt": "Dec 11, 2026",
-   "is_new": true,
+   "is_new": false,
    "new_today": false,
    "discussion_url": null,
    "sources": [
@@ -6990,7 +7013,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.725334
+   "rank": 0.691066
   },
   {
    "key": "url:52d8317fb67a218a",
@@ -7013,7 +7036,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.153068
+   "rank": 0.145836
   },
   {
    "key": "url:3452b454ffb39a67",
@@ -7036,7 +7059,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102093
+   "rank": 0.09727
   },
   {
    "key": "url:568ebf5a4ee40601",
@@ -7059,7 +7082,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102093
+   "rank": 0.09727
   },
   {
    "key": "url:6bb2982eca1109be",
@@ -7082,7 +7105,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102093
+   "rank": 0.09727
   },
   {
    "key": "url:6bc4a5bae1ee9f9e",
@@ -7105,7 +7128,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102093
+   "rank": 0.09727
   },
   {
    "key": "url:844f23d8b019fb81",
@@ -7128,7 +7151,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102093
+   "rank": 0.09727
   },
   {
    "key": "url:973853d4eab86c11",
@@ -7151,7 +7174,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102093
+   "rank": 0.09727
   },
   {
    "key": "url:b54b97f7528584be",
@@ -7174,7 +7197,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102093
+   "rank": 0.09727
   },
   {
    "key": "url:cfc0b56ebece6057",
@@ -7197,7 +7220,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102093
+   "rank": 0.09727
   },
   {
    "key": "url:4fca3646149341f3",
@@ -7220,7 +7243,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "url:dc5def540e9b8c99",
@@ -7243,7 +7266,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 9.2e-05
+   "rank": 8.7e-05
   },
   {
    "key": "url:6a8ddb9df88d3128",
@@ -7266,7 +7289,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 7.5e-05
+   "rank": 7.2e-05
   },
   {
    "key": "yt:Fgpu5IVhN3M",
@@ -7289,7 +7312,7 @@
    "score": 15,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.981621
+   "rank": 0.935245
   },
   {
    "key": "yt:SluXxKSsWRA",
@@ -7312,7 +7335,7 @@
    "score": 15,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.487301
+   "rank": 0.464279
   },
   {
    "key": "yt:IBnQRZledQo",
@@ -7335,7 +7358,7 @@
    "score": 17,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.47122
+   "rank": 0.448958
   },
   {
    "key": "yt:ShNY52X8ykE",
@@ -7358,7 +7381,7 @@
    "score": 17,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.340403
+   "rank": 0.324321
   },
   {
    "key": "yt:PMIGsnCBles",
@@ -7381,7 +7404,7 @@
    "score": 13,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.245443
+   "rank": 0.233848
   },
   {
    "key": "yt:AkO5stCi0gw",
@@ -7404,7 +7427,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.234682
+   "rank": 0.223595
   },
   {
    "key": "yt:WELzHlLgmE0",
@@ -7427,7 +7450,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.149816
+   "rank": 0.142738
   },
   {
    "key": "yt:K7oKtlNcMO0",
@@ -7450,7 +7473,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.121279
+   "rank": 0.115549
   },
   {
    "key": "yt:YVNMld8x2C8",
@@ -7473,7 +7496,7 @@
    "score": 11,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.116489
+   "rank": 0.110986
   },
   {
    "key": "yt:37RH0UcvgUM",
@@ -7496,7 +7519,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:5kAxzGzOpUU",
@@ -7519,7 +7542,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:8axrTAheuc4",
@@ -7542,7 +7565,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:Is2FoGBUI08",
@@ -7565,7 +7588,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:NVp84UlV0Ww",
@@ -7588,7 +7611,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:f2EAPpBLass",
@@ -7611,7 +7634,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:gjdHpZWxujA",
@@ -7634,7 +7657,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:jyv_AuFiMA4",
@@ -7657,7 +7680,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:sXwDrcd1t-E",
@@ -7680,7 +7703,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:zVSpOHXop8A",
@@ -7703,7 +7726,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:CIkwoNxj9y4",
@@ -7726,7 +7749,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.098896
+   "rank": 0.094224
   },
   {
    "key": "yt:hGu7IIyuRlY",
@@ -7749,7 +7772,7 @@
    "score": 13,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.062667
+   "rank": 0.059707
   },
   {
    "key": "yt:qt88EYp7ngk",
@@ -7772,7 +7795,7 @@
    "score": 11,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.062667
+   "rank": 0.059707
   },
   {
    "key": "yt:dq0EEmaiXdI",
@@ -7795,7 +7818,7 @@
    "score": 11,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.062667
+   "rank": 0.059707
   },
   {
    "key": "yt:8G8SGZj74zA",
@@ -7818,7 +7841,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.062667
+   "rank": 0.059707
   },
   {
    "key": "yt:GHhIVQe-3dg",
@@ -7841,7 +7864,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.062667
+   "rank": 0.059707
   },
   {
    "key": "yt:POuPMgHDoHQ",
@@ -7864,7 +7887,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.062667
+   "rank": 0.059707
   },
   {
    "key": "yt:W1Js9GNkWKg",
@@ -7887,7 +7910,7 @@
    "score": 11,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.062667
+   "rank": 0.059707
   },
   {
    "key": "yt:dJ7qp71r4No",
@@ -7910,7 +7933,7 @@
    "score": 13,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.062667
+   "rank": 0.059707
   },
   {
    "key": "yt:2KAFUAwajZk",
@@ -7933,7 +7956,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.062667
+   "rank": 0.059707
   },
   {
    "key": "yt:4AYUJE8fi1I",
@@ -7956,7 +7979,7 @@
    "score": 11,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.062667
+   "rank": 0.059707
   },
   {
    "key": "yt:CbOElleT2hk",
@@ -7979,7 +8002,7 @@
    "score": 15,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.062667
+   "rank": 0.059707
   },
   {
    "key": "yt:jTV4flu8nHM",
@@ -8002,7 +8025,7 @@
    "score": 11,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.062656
+   "rank": 0.059696
   },
   {
    "key": "arxiv:2612.23552",
@@ -8025,7 +8048,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.833518
+   "rank": 0.79414
   },
   {
    "key": "arxiv:2612.22460",
@@ -8048,7 +8071,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.815799
+   "rank": 0.777257
   },
   {
    "key": "arxiv:2612.18358",
@@ -8071,7 +8094,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.697542
+   "rank": 0.664587
   },
   {
    "key": "arxiv:2612.15937",
@@ -8094,7 +8117,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.649337
+   "rank": 0.61866
   },
   {
    "key": "arxiv:2612.14895",
@@ -8117,7 +8140,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.633377
+   "rank": 0.603453
   },
   {
    "key": "arxiv:2612.14048",
@@ -8140,7 +8163,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.615121
+   "rank": 0.58606
   },
   {
    "key": "arxiv:2612.13198",
@@ -8163,7 +8186,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.6043
+   "rank": 0.57575
   },
   {
    "key": "arxiv:2612.08917",
@@ -8186,7 +8209,7 @@
    "score": 9,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.596227
+   "rank": 0.571607
   },
   {
    "key": "arxiv:2612.07101",
@@ -8209,7 +8232,7 @@
    "score": 7,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.565835
+   "rank": 0.54265
   },
   {
    "key": "arxiv:2612.00110",
@@ -8232,7 +8255,7 @@
    "score": 7,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.484924
+   "rank": 0.465562
   },
   {
    "key": "arxiv:2612.03963",
@@ -8255,7 +8278,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.450081
+   "rank": 0.428818
   },
   {
    "key": "arxiv:2612.03925",
@@ -8278,7 +8301,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.449688
+   "rank": 0.428443
   },
   {
    "key": "arxiv:2612.03530",
@@ -8301,7 +8324,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.445347
+   "rank": 0.424307
   },
   {
    "key": "arxiv:2612.01621",
@@ -8324,7 +8347,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.425642
+   "rank": 0.405533
   },
   {
    "key": "arxiv:2611.41085",
@@ -8347,7 +8370,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.40581
+   "rank": 0.386637
   },
   {
    "key": "arxiv:2611.32517",
@@ -8370,7 +8393,7 @@
    "score": 11,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.376573
+   "rank": 0.36233
   },
   {
    "key": "arxiv:2611.38734",
@@ -8393,7 +8416,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.36615
+   "rank": 0.348852
   },
   {
    "key": "arxiv:2611.34769",
@@ -8416,7 +8439,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.31996
+   "rank": 0.304844
   },
   {
    "key": "arxiv:2611.30774",
@@ -8439,7 +8462,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.288072
+   "rank": 0.274462
   },
   {
    "key": "arxiv:2611.28486",
@@ -8462,7 +8485,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.254228
+   "rank": 0.242217
   },
   {
    "key": "arxiv:2606.13759",
@@ -8485,7 +8508,7 @@
    "score": null,
    "citation_count": 8,
    "comment_count": null,
-   "rank": 0.238125
+   "rank": 0.238122
   },
   {
    "key": "arxiv:2611.23471",
@@ -8508,7 +8531,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.216555
+   "rank": 0.206324
   },
   {
    "key": "arxiv:2611.22812",
@@ -8531,7 +8554,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.213749
+   "rank": 0.20365
   },
   {
    "key": "arxiv:2611.21528",
@@ -8554,7 +8577,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.20522
+   "rank": 0.195525
   },
   {
    "key": "arxiv:2611.19584",
@@ -8577,7 +8600,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.186323
+   "rank": 0.17752
   },
   {
    "key": "arxiv:2611.17898",
@@ -8600,7 +8623,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.173382
+   "rank": 0.16519
   },
   {
    "key": "arxiv:2611.16737",
@@ -8623,7 +8646,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.166475
+   "rank": 0.15861
   },
   {
    "key": "arxiv:2611.16634",
@@ -8646,7 +8669,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.16587
+   "rank": 0.158034
   },
   {
    "key": "arxiv:2611.16185",
@@ -8669,7 +8692,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.162893
+   "rank": 0.155197
   },
   {
    "key": "arxiv:2611.15532",
@@ -8692,7 +8715,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.158898
+   "rank": 0.151391
   },
   {
    "key": "arxiv:2611.12231",
@@ -8715,7 +8738,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.143062
+   "rank": 0.136303
   },
   {
    "key": "arxiv:2611.12036",
@@ -8738,7 +8761,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.142134
+   "rank": 0.135419
   },
   {
    "key": "arxiv:2611.10360",
@@ -8761,7 +8784,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.126774
+   "rank": 0.120785
   },
   {
    "key": "arxiv:2606.25435",
@@ -8784,7 +8807,7 @@
    "score": null,
    "citation_count": 2,
    "comment_count": null,
-   "rank": 0.119174
+   "rank": 0.119167
   },
   {
    "key": "arxiv:2611.07390",
@@ -8807,7 +8830,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.115495
+   "rank": 0.110039
   },
   {
    "key": "arxiv:2611.05970",
@@ -8830,7 +8853,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.110241
+   "rank": 0.105032
   },
   {
    "key": "arxiv:2611.02378",
@@ -8853,7 +8876,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.099168
+   "rank": 0.094483
   },
   {
    "key": "arxiv:2611.01254",
@@ -8876,7 +8899,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.093379
+   "rank": 0.088967
   },
   {
    "key": "arxiv:2610.41469",
@@ -8899,7 +8922,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.086824
+   "rank": 0.082722
   },
   {
    "key": "arxiv:2610.37007",
@@ -8922,7 +8945,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.075074
+   "rank": 0.071527
   },
   {
    "key": "arxiv:2607.19931",
@@ -8945,7 +8968,7 @@
    "score": null,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.000603
+   "rank": 0.000574
   },
   {
    "key": "url:45fa792d10432582",
@@ -8968,7 +8991,7 @@
    "score": 6,
    "citation_count": null,
    "comment_count": 1,
-   "rank": 0.886523
+   "rank": 0.848188
   },
   {
    "key": "hn:50055593",
@@ -8991,7 +9014,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": 126,
-   "rank": 0.534934
+   "rank": 0.533283
   },
   {
    "key": "hn:43187473",
@@ -9014,7 +9037,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": 46,
-   "rank": 0.519208
+   "rank": 0.514385
   },
   {
    "key": "hn:49406539",
@@ -9037,7 +9060,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": 288,
-   "rank": 0.502939
+   "rank": 0.5028
   },
   {
    "key": "hn:48037760",
@@ -9129,7 +9152,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:C6vZO9I8HfA",
@@ -9152,7 +9175,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:hwWh9hUwYSA",
@@ -9175,7 +9198,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:jy4kBAzJCKM",
@@ -9198,7 +9221,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "arxiv:2612.24384",
@@ -9221,7 +9244,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.852359
+   "rank": 0.81209
   },
   {
    "key": "arxiv:2612.23636",
@@ -9244,7 +9267,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.836055
+   "rank": 0.796556
   },
   {
    "key": "arxiv:2612.23383",
@@ -9267,7 +9290,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.827698
+   "rank": 0.788594
   },
   {
    "key": "arxiv:2612.23318",
@@ -9290,7 +9313,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.825453
+   "rank": 0.786455
   },
   {
    "key": "arxiv:2612.17018",
@@ -9313,7 +9336,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.670523
+   "rank": 0.638845
   },
   {
    "key": "arxiv:2612.15349",
@@ -9336,7 +9359,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.639871
+   "rank": 0.609641
   },
   {
    "key": "arxiv:2612.14800",
@@ -9359,7 +9382,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.631685
+   "rank": 0.601841
   },
   {
    "key": "arxiv:2612.12787",
@@ -9382,7 +9405,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.598645
+   "rank": 0.570363
   },
   {
    "key": "arxiv:2612.12711",
@@ -9405,7 +9428,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.597462
+   "rank": 0.569235
   },
   {
    "key": "arxiv:2612.12684",
@@ -9428,7 +9451,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.597114
+   "rank": 0.568904
   },
   {
    "key": "arxiv:2612.09745",
@@ -9451,7 +9474,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.547685
+   "rank": 0.52181
   },
   {
    "key": "arxiv:2612.07198",
@@ -9474,7 +9497,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.491901
+   "rank": 0.468662
   },
   {
    "key": "arxiv:2611.40117",
@@ -9497,7 +9520,7 @@
    "score": 13,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.469031
+   "rank": 0.45042
   },
   {
    "key": "arxiv:2612.03287",
@@ -9520,7 +9543,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.442726
+   "rank": 0.42181
   },
   {
    "key": "arxiv:2611.37192",
@@ -9543,7 +9566,7 @@
    "score": 13,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.423107
+   "rank": 0.406666
   },
   {
    "key": "arxiv:2611.37213",
@@ -9566,7 +9589,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.348152
+   "rank": 0.331704
   },
   {
    "key": "arxiv:2611.35533",
@@ -9589,7 +9612,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.327315
+   "rank": 0.311852
   },
   {
    "key": "arxiv:2611.34516",
@@ -9612,7 +9635,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.318313
+   "rank": 0.303275
   },
   {
    "key": "arxiv:2611.30420",
@@ -9635,7 +9658,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.285466
+   "rank": 0.27198
   },
   {
    "key": "arxiv:2611.28282",
@@ -9658,30 +9681,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.251087
-  },
-  {
-   "key": "arxiv:2611.27560",
-   "title": "TITAN: DRL-Based Dynamic Scheduling and Resource Allocation for Tactile Internet",
-   "url": "https://arxiv.org/abs/2611.27560",
-   "kind": "paper",
-   "topic": "macphy",
-   "topic_label": "MAC/PHY protocols",
-   "site": "arXiv cs.NI",
-   "origin": "check",
-   "published_at": "2026-11-20T12:57:20Z",
-   "first_seen_at": "2026-11-24T00:33:28Z",
-   "first_seen_pt": "Nov 23, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 7,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.247419
+   "rank": 0.239225
   },
   {
    "key": "arxiv:2611.17492",
@@ -9704,7 +9704,30 @@
    "score": 9,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.244201
+   "rank": 0.236211
+  },
+  {
+   "key": "arxiv:2611.27560",
+   "title": "TITAN: DRL-Based Dynamic Scheduling and Resource Allocation for Tactile Internet",
+   "url": "https://arxiv.org/abs/2611.27560",
+   "kind": "paper",
+   "topic": "macphy",
+   "topic_label": "MAC/PHY protocols",
+   "site": "arXiv cs.NI",
+   "origin": "check",
+   "published_at": "2026-11-20T12:57:20Z",
+   "first_seen_at": "2026-11-24T00:33:28Z",
+   "first_seen_pt": "Nov 23, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 7,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.23573
   },
   {
    "key": "arxiv:2611.07225",
@@ -9727,7 +9750,7 @@
    "score": 15,
    "citation_count": 2,
    "comment_count": null,
-   "rank": 0.233534
+   "rank": 0.228124
   },
   {
    "key": "arxiv:2611.23940",
@@ -9750,7 +9773,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.221113
+   "rank": 0.210667
   },
   {
    "key": "arxiv:2611.15577",
@@ -9773,53 +9796,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.159127
-  },
-  {
-   "key": "arxiv:2611.15281",
-   "title": "Priority-Based Network Access with Strict-Priority Scheduling in PLCA Multidrop Networks",
-   "url": "https://arxiv.org/abs/2611.15281",
-   "kind": "paper",
-   "topic": "macphy",
-   "topic_label": "MAC/PHY protocols",
-   "site": "arXiv cs.NI",
-   "origin": "check",
-   "published_at": "2026-11-11T10:10:48Z",
-   "first_seen_at": "2026-11-13T20:15:50Z",
-   "first_seen_pt": "Nov 13, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 7,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.157553
-  },
-  {
-   "key": "arxiv:2611.15054",
-   "title": "Reduced-Complexity WMMSE Approach for Cell-Free Massive MIMO Systems With Finite-Capacity Fronthaul Links",
-   "url": "https://arxiv.org/abs/2611.15054",
-   "kind": "paper",
-   "topic": "macphy",
-   "topic_label": "MAC/PHY protocols",
-   "site": "arXiv cs.IT",
-   "origin": "check",
-   "published_at": "2026-11-11T05:25:46Z",
-   "first_seen_at": "2026-11-13T20:15:50Z",
-   "first_seen_pt": "Nov 13, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 13,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.156017
+   "rank": 0.151609
   },
   {
    "key": "arxiv:2608.04338",
@@ -9842,7 +9819,53 @@
    "score": null,
    "citation_count": 3,
    "comment_count": null,
-   "rank": 0.151396
+   "rank": 0.151339
+  },
+  {
+   "key": "arxiv:2611.15281",
+   "title": "Priority-Based Network Access with Strict-Priority Scheduling in PLCA Multidrop Networks",
+   "url": "https://arxiv.org/abs/2611.15281",
+   "kind": "paper",
+   "topic": "macphy",
+   "topic_label": "MAC/PHY protocols",
+   "site": "arXiv cs.NI",
+   "origin": "check",
+   "published_at": "2026-11-11T10:10:48Z",
+   "first_seen_at": "2026-11-13T20:15:50Z",
+   "first_seen_pt": "Nov 13, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 7,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.15011
+  },
+  {
+   "key": "arxiv:2611.15054",
+   "title": "Reduced-Complexity WMMSE Approach for Cell-Free Massive MIMO Systems With Finite-Capacity Fronthaul Links",
+   "url": "https://arxiv.org/abs/2611.15054",
+   "kind": "paper",
+   "topic": "macphy",
+   "topic_label": "MAC/PHY protocols",
+   "site": "arXiv cs.IT",
+   "origin": "check",
+   "published_at": "2026-11-11T05:25:46Z",
+   "first_seen_at": "2026-11-13T20:15:50Z",
+   "first_seen_pt": "Nov 13, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 13,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.148646
   },
   {
    "key": "arxiv:2611.07855",
@@ -9865,7 +9888,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.117386
+   "rank": 0.11184
   },
   {
    "key": "arxiv:2611.06726",
@@ -9888,7 +9911,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.112813
+   "rank": 0.107483
   },
   {
    "key": "arxiv:2609.29846",
@@ -9911,7 +9934,7 @@
    "score": null,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.089424
+   "rank": 0.088747
   },
   {
    "key": "arxiv:2609.28852",
@@ -9934,7 +9957,7 @@
    "score": null,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.088732
+   "rank": 0.088087
   },
   {
    "key": "arxiv:2610.39290",
@@ -9957,7 +9980,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.081671
+   "rank": 0.077813
   },
   {
    "key": "arxiv:2610.36868",
@@ -9980,7 +10003,7 @@
    "score": null,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.073413
+   "rank": 0.069945
   },
   {
    "key": "hn:24273919",
@@ -10003,7 +10026,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": 84,
-   "rank": 0.583399
+   "rank": 0.578576
   },
   {
    "key": "hn:25814237",
@@ -10026,7 +10049,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": 55,
-   "rank": 0.538189
+   "rank": 0.533366
   },
   {
    "key": "hn:17290302",
@@ -10049,7 +10072,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": 10,
-   "rank": 0.361871
+   "rank": 0.357049
   },
   {
    "key": "hn:45941025",
@@ -10095,7 +10118,7 @@
    "score": 13,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.143903
+   "rank": 0.137104
   },
   {
    "key": "yt:-xdcndtzrFc",
@@ -10118,7 +10141,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:F6B4Kyj2rLw",
@@ -10141,7 +10164,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:V9GwqFoN2WI",
@@ -10164,7 +10187,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:nmgFG7PUHfo",
@@ -10187,7 +10210,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:o-ZqKY6NqRU",
@@ -10210,7 +10233,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:spUNpyF58BY",
@@ -10233,7 +10256,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:zOziioXnn-k",
@@ -10256,7 +10279,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:wJg4ok05vkY",
@@ -10279,7 +10302,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.000175
+   "rank": 0.000167
   },
   {
    "key": "arxiv:2612.28390",
@@ -10302,7 +10325,7 @@
    "score": 11,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.937974
+   "rank": 0.89366
   },
   {
    "key": "arxiv:2612.28345",
@@ -10325,7 +10348,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.937005
+   "rank": 0.892737
   },
   {
    "key": "arxiv:2612.28256",
@@ -10348,7 +10371,7 @@
    "score": 15,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.935212
+   "rank": 0.891029
   },
   {
    "key": "arxiv:2612.24431",
@@ -10371,7 +10394,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.853307
+   "rank": 0.812993
   },
   {
    "key": "arxiv:2612.24006",
@@ -10394,7 +10417,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.8454
+   "rank": 0.80546
   },
   {
    "key": "arxiv:2612.23609",
@@ -10417,7 +10440,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.835219
+   "rank": 0.795759
   },
   {
    "key": "arxiv:2612.21467",
@@ -10440,7 +10463,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.797845
+   "rank": 0.760152
   },
   {
    "key": "arxiv:2612.19822",
@@ -10463,7 +10486,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.731166
+   "rank": 0.696623
   },
   {
    "key": "arxiv:2612.19761",
@@ -10486,7 +10509,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.728819
+   "rank": 0.694387
   },
   {
    "key": "arxiv:2612.16876",
@@ -10509,7 +10532,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.668769
+   "rank": 0.637174
   },
   {
    "key": "arxiv:2612.16046",
@@ -10532,7 +10555,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.653253
+   "rank": 0.622391
   },
   {
    "key": "arxiv:2612.15753",
@@ -10555,7 +10578,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.64344
+   "rank": 0.613042
   },
   {
    "key": "arxiv:2612.14812",
@@ -10578,7 +10601,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.631976
+   "rank": 0.602118
   },
   {
    "key": "arxiv:2612.14796",
@@ -10601,7 +10624,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.631635
+   "rank": 0.601794
   },
   {
    "key": "arxiv:2612.14748",
@@ -10624,7 +10647,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.630784
+   "rank": 0.600983
   },
   {
    "key": "arxiv:2612.14722",
@@ -10647,7 +10670,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.630391
+   "rank": 0.600609
   },
   {
    "key": "arxiv:2612.14709",
@@ -10670,7 +10693,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.630204
+   "rank": 0.60043
   },
   {
    "key": "arxiv:2612.14490",
@@ -10693,7 +10716,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.626644
+   "rank": 0.597039
   },
   {
    "key": "arxiv:2612.13606",
@@ -10716,7 +10739,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.609547
+   "rank": 0.58075
   },
   {
    "key": "arxiv:2612.13176",
@@ -10739,7 +10762,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.603942
+   "rank": 0.575409
   },
   {
    "key": "arxiv:2612.11412",
@@ -10762,7 +10785,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.578209
+   "rank": 0.550892
   },
   {
    "key": "arxiv:2612.10839",
@@ -10785,7 +10808,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.57186
+   "rank": 0.544843
   },
   {
    "key": "arxiv:2612.03412",
@@ -10808,7 +10831,7 @@
    "score": 7,
    "citation_count": 2,
    "comment_count": null,
-   "rank": 0.563344
+   "rank": 0.542353
   },
   {
    "key": "arxiv:2612.09888",
@@ -10831,7 +10854,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.551189
+   "rank": 0.525149
   },
   {
    "key": "arxiv:2612.09693",
@@ -10854,7 +10877,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.546243
+   "rank": 0.520436
   },
   {
    "key": "arxiv:2612.05952",
@@ -10877,7 +10900,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.47367
+   "rank": 0.451292
   },
   {
    "key": "arxiv:2612.05135",
@@ -10900,30 +10923,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.46548
-  },
-  {
-   "key": "arxiv:2612.02994",
-   "title": "Diffusion-Enhanced Joint Channel Estimation and Data Detection for Asynchronous Cell-Free Massive MIMO Systems",
-   "url": "https://arxiv.org/abs/2612.02994",
-   "kind": "paper",
-   "topic": "sp",
-   "topic_label": "Signal processing",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-12-02T02:06:54Z",
-   "first_seen_at": "2026-12-03T15:33:02Z",
-   "first_seen_pt": "Dec 3, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 13,
-   "citation_count": null,
-   "comment_count": null,
-   "rank": 0.438275
+   "rank": 0.443489
   },
   {
    "key": "arxiv:2611.30640",
@@ -10946,7 +10946,30 @@
    "score": 7,
    "citation_count": 3,
    "comment_count": null,
-   "rank": 0.437332
+   "rank": 0.423766
+  },
+  {
+   "key": "arxiv:2612.02994",
+   "title": "Diffusion-Enhanced Joint Channel Estimation and Data Detection for Asynchronous Cell-Free Massive MIMO Systems",
+   "url": "https://arxiv.org/abs/2612.02994",
+   "kind": "paper",
+   "topic": "sp",
+   "topic_label": "Signal processing",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-12-02T02:06:54Z",
+   "first_seen_at": "2026-12-03T15:33:02Z",
+   "first_seen_pt": "Dec 3, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 13,
+   "citation_count": null,
+   "comment_count": null,
+   "rank": 0.417569
   },
   {
    "key": "arxiv:2612.01297",
@@ -10969,7 +10992,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.423011
+   "rank": 0.403027
   },
   {
    "key": "arxiv:2612.00412",
@@ -10992,7 +11015,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.413378
+   "rank": 0.393849
   },
   {
    "key": "arxiv:2611.40974",
@@ -11015,7 +11038,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.405008
+   "rank": 0.385873
   },
   {
    "key": "arxiv:2611.40740",
@@ -11038,7 +11061,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.40283
+   "rank": 0.383798
   },
   {
    "key": "arxiv:2611.40649",
@@ -11061,7 +11084,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.402013
+   "rank": 0.38302
   },
   {
    "key": "arxiv:2611.38595",
@@ -11084,7 +11107,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.363387
+   "rank": 0.346219
   },
   {
    "key": "arxiv:2611.38313",
@@ -11107,7 +11130,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.356425
+   "rank": 0.339586
   },
   {
    "key": "arxiv:2611.37082",
@@ -11130,7 +11153,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.346856
+   "rank": 0.330469
   },
   {
    "key": "arxiv:2611.37045",
@@ -11153,7 +11176,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.346441
+   "rank": 0.330074
   },
   {
    "key": "arxiv:2611.35776",
@@ -11176,7 +11199,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.330157
+   "rank": 0.314559
   },
   {
    "key": "arxiv:2611.35628",
@@ -11199,7 +11222,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.328722
+   "rank": 0.313192
   },
   {
    "key": "arxiv:2611.35616",
@@ -11222,30 +11245,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.328581
-  },
-  {
-   "key": "arxiv:2611.34942",
-   "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
-   "url": "https://arxiv.org/abs/2611.34942",
-   "kind": "paper",
-   "topic": "sp",
-   "topic_label": "Signal processing",
-   "site": "arXiv cs.NI",
-   "origin": "check",
-   "published_at": "2026-11-25T18:59:57Z",
-   "first_seen_at": "2026-11-26T22:04:58Z",
-   "first_seen_pt": "Nov 26, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 7,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.320892
+   "rank": 0.313057
   },
   {
    "key": "arxiv:2611.27022",
@@ -11268,7 +11268,30 @@
    "score": 9,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.317438
+   "rank": 0.305988
+  },
+  {
+   "key": "arxiv:2611.34942",
+   "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
+   "url": "https://arxiv.org/abs/2611.34942",
+   "kind": "paper",
+   "topic": "sp",
+   "topic_label": "Signal processing",
+   "site": "arXiv cs.NI",
+   "origin": "check",
+   "published_at": "2026-11-25T18:59:57Z",
+   "first_seen_at": "2026-11-26T22:04:58Z",
+   "first_seen_pt": "Nov 26, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 7,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.305732
   },
   {
    "key": "arxiv:2611.34074",
@@ -11291,7 +11314,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.314806
+   "rank": 0.299933
   },
   {
    "key": "arxiv:2611.32506",
@@ -11314,7 +11337,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.301387
+   "rank": 0.287148
   },
   {
    "key": "arxiv:2611.32442",
@@ -11337,7 +11360,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.300819
+   "rank": 0.286607
   },
   {
    "key": "arxiv:2611.11473",
@@ -11360,7 +11383,7 @@
    "score": 7,
    "citation_count": 3,
    "comment_count": null,
-   "rank": 0.287698
+   "rank": 0.281201
   },
   {
    "key": "arxiv:2611.30586",
@@ -11383,7 +11406,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.286741
+   "rank": 0.273194
   },
   {
    "key": "arxiv:2611.29885",
@@ -11406,7 +11429,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.280339
+   "rank": 0.267094
   },
   {
    "key": "arxiv:2611.29820",
@@ -11429,7 +11452,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.278827
+   "rank": 0.265654
   },
   {
    "key": "arxiv:2611.29758",
@@ -11452,7 +11475,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.277627
+   "rank": 0.264511
   },
   {
    "key": "arxiv:2611.31296",
@@ -11475,7 +11498,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.256619
+   "rank": 0.244495
   },
   {
    "key": "arxiv:2611.28462",
@@ -11498,30 +11521,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.253942
-  },
-  {
-   "key": "arxiv:2611.27813",
-   "title": "A Dual-Mode Protocol for Space-Time-Coding Metasurfaces in OFDM ISAC Systems",
-   "url": "https://arxiv.org/abs/2611.27813",
-   "kind": "paper",
-   "topic": "sp",
-   "topic_label": "Signal processing",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-20T16:41:03Z",
-   "first_seen_at": "2026-11-24T00:33:28Z",
-   "first_seen_pt": "Nov 23, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 13,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.24933
+   "rank": 0.241945
   },
   {
    "key": "arxiv:2611.17723",
@@ -11544,18 +11544,18 @@
    "score": 9,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.24692
+   "rank": 0.238803
   },
   {
-   "key": "arxiv:2611.27185",
-   "title": "Hybrid-Field Interference Suppression for Low-Complexity Uplink Channel Estimation",
-   "url": "https://arxiv.org/abs/2611.27185",
+   "key": "arxiv:2611.27813",
+   "title": "A Dual-Mode Protocol for Space-Time-Coding Metasurfaces in OFDM ISAC Systems",
+   "url": "https://arxiv.org/abs/2611.27813",
    "kind": "paper",
    "topic": "sp",
    "topic_label": "Signal processing",
    "site": "arXiv eess.SP",
    "origin": "check",
-   "published_at": "2026-11-20T06:18:21Z",
+   "published_at": "2026-11-20T16:41:03Z",
    "first_seen_at": "2026-11-24T00:33:28Z",
    "first_seen_pt": "Nov 23, 2026",
    "is_new": false,
@@ -11564,10 +11564,10 @@
    "sources": [
     "arxiv"
    ],
-   "score": 7,
+   "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.244048
+   "rank": 0.23755
   },
   {
    "key": "arxiv:2611.16643",
@@ -11590,7 +11590,30 @@
    "score": 9,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.241027
+   "rank": 0.233188
+  },
+  {
+   "key": "arxiv:2611.27185",
+   "title": "Hybrid-Field Interference Suppression for Low-Complexity Uplink Channel Estimation",
+   "url": "https://arxiv.org/abs/2611.27185",
+   "kind": "paper",
+   "topic": "sp",
+   "topic_label": "Signal processing",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-20T06:18:21Z",
+   "first_seen_at": "2026-11-24T00:33:28Z",
+   "first_seen_pt": "Nov 23, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 7,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.232518
   },
   {
    "key": "arxiv:2611.26121",
@@ -11613,7 +11636,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.235873
+   "rank": 0.224729
   },
   {
    "key": "arxiv:2611.25995",
@@ -11636,7 +11659,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.235135
+   "rank": 0.224026
   },
   {
    "key": "arxiv:2611.25756",
@@ -11659,7 +11682,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.233541
+   "rank": 0.222508
   },
   {
    "key": "arxiv:2611.24693",
@@ -11682,7 +11705,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.225667
+   "rank": 0.215005
   },
   {
    "key": "arxiv:2611.12166",
@@ -11705,30 +11728,7 @@
    "score": 9,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.217849
-  },
-  {
-   "key": "arxiv:2611.22548",
-   "title": "Temporal Diffusion Models for Joint Signal-Channel Estimation under Gaussian and $α$-Stable MIMO Channels",
-   "url": "https://arxiv.org/abs/2611.22548",
-   "kind": "paper",
-   "topic": "sp",
-   "topic_label": "Signal processing",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-17T10:39:09Z",
-   "first_seen_at": "2026-11-18T21:04:02Z",
-   "first_seen_pt": "Nov 18, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 9,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.212258
+   "rank": 0.211104
   },
   {
    "key": "arxiv:2611.11275",
@@ -11751,53 +11751,30 @@
    "score": 9,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.210855
+   "rank": 0.204441
   },
   {
-   "key": "arxiv:2611.20271",
-   "title": "ANNA: Attention-Free Neural Neighborhood Aggregation for Channel Estimation on Regenerative NTN Payloads",
-   "url": "https://arxiv.org/abs/2611.20271",
+   "key": "arxiv:2611.22548",
+   "title": "Temporal Diffusion Models for Joint Signal-Channel Estimation under Gaussian and $α$-Stable MIMO Channels",
+   "url": "https://arxiv.org/abs/2611.22548",
    "kind": "paper",
    "topic": "sp",
    "topic_label": "Signal processing",
    "site": "arXiv eess.SP",
    "origin": "check",
-   "published_at": "2026-11-15T21:59:53Z",
-   "first_seen_at": "2026-11-17T21:28:46Z",
-   "first_seen_pt": "Nov 17, 2026",
+   "published_at": "2026-11-17T10:39:09Z",
+   "first_seen_at": "2026-11-18T21:04:02Z",
+   "first_seen_pt": "Nov 18, 2026",
    "is_new": false,
    "new_today": false,
    "discussion_url": null,
    "sources": [
     "arxiv"
    ],
-   "score": 11,
+   "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.196799
-  },
-  {
-   "key": "arxiv:2611.20066",
-   "title": "Density-First Design of Anti-Jamming Sparse Spreading Codes for NB-IoT",
-   "url": "https://arxiv.org/abs/2611.20066",
-   "kind": "paper",
-   "topic": "sp",
-   "topic_label": "Signal processing",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-15T15:16:58Z",
-   "first_seen_at": "2026-11-17T21:28:46Z",
-   "first_seen_pt": "Nov 17, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 7,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.194092
+   "rank": 0.20223
   },
   {
    "key": "arxiv:2610.36787",
@@ -11820,7 +11797,53 @@
    "score": 9,
    "citation_count": 2,
    "comment_count": null,
-   "rank": 0.193641
+   "rank": 0.190115
+  },
+  {
+   "key": "arxiv:2611.20271",
+   "title": "ANNA: Attention-Free Neural Neighborhood Aggregation for Channel Estimation on Regenerative NTN Payloads",
+   "url": "https://arxiv.org/abs/2611.20271",
+   "kind": "paper",
+   "topic": "sp",
+   "topic_label": "Signal processing",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-15T21:59:53Z",
+   "first_seen_at": "2026-11-17T21:28:46Z",
+   "first_seen_pt": "Nov 17, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 11,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.187502
+  },
+  {
+   "key": "arxiv:2611.20066",
+   "title": "Density-First Design of Anti-Jamming Sparse Spreading Codes for NB-IoT",
+   "url": "https://arxiv.org/abs/2611.20066",
+   "kind": "paper",
+   "topic": "sp",
+   "topic_label": "Signal processing",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-15T15:16:58Z",
+   "first_seen_at": "2026-11-17T21:28:46Z",
+   "first_seen_pt": "Nov 17, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 7,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.184922
   },
   {
    "key": "arxiv:2611.06181",
@@ -11843,7 +11866,7 @@
    "score": 9,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.186231
+   "rank": 0.18098
   },
   {
    "key": "arxiv:2611.19282",
@@ -11866,7 +11889,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.182491
+   "rank": 0.173869
   },
   {
    "key": "arxiv:2611.19052",
@@ -11889,7 +11912,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.1793
+   "rank": 0.17083
   },
   {
    "key": "arxiv:2611.18450",
@@ -11912,7 +11935,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.176557
+   "rank": 0.168216
   },
   {
    "key": "arxiv:2611.18205",
@@ -11935,7 +11958,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.175395
+   "rank": 0.167109
   },
   {
    "key": "arxiv:2611.18039",
@@ -11958,7 +11981,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.174305
+   "rank": 0.16607
   },
   {
    "key": "arxiv:2611.18013",
@@ -11981,7 +12004,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.174134
+   "rank": 0.165907
   },
   {
    "key": "arxiv:2611.16292",
@@ -12004,7 +12027,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.163712
+   "rank": 0.155977
   },
   {
    "key": "arxiv:2611.16177",
@@ -12027,30 +12050,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.162828
-  },
-  {
-   "key": "arxiv:2611.15045",
-   "title": "Affine Frequency Division Multiplexing With Pre-Chirp Spreading Index Modulation: A CSI-Driven Secure Transmission Framework",
-   "url": "https://arxiv.org/abs/2611.15045",
-   "kind": "paper",
-   "topic": "sp",
-   "topic_label": "Signal processing",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-11T05:13:32Z",
-   "first_seen_at": "2026-11-13T20:15:50Z",
-   "first_seen_pt": "Nov 13, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 11,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.155951
+   "rank": 0.155136
   },
   {
    "key": "arxiv:2610.38918",
@@ -12073,18 +12073,18 @@
    "score": 11,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.155675
+   "rank": 0.151868
   },
   {
-   "key": "arxiv:2611.14877",
-   "title": "Message-Passing-Based Bayesian Joint Channel Estimation and Data Detection for Pilot-Guard-Free AFDM",
-   "url": "https://arxiv.org/abs/2611.14877",
+   "key": "arxiv:2611.15045",
+   "title": "Affine Frequency Division Multiplexing With Pre-Chirp Spreading Index Modulation: A CSI-Driven Secure Transmission Framework",
+   "url": "https://arxiv.org/abs/2611.15045",
    "kind": "paper",
    "topic": "sp",
    "topic_label": "Signal processing",
-   "site": "arXiv cs.IT",
+   "site": "arXiv eess.SP",
    "origin": "check",
-   "published_at": "2026-11-11T01:05:42Z",
+   "published_at": "2026-11-11T05:13:32Z",
    "first_seen_at": "2026-11-13T20:15:50Z",
    "first_seen_pt": "Nov 13, 2026",
    "is_new": false,
@@ -12093,33 +12093,10 @@
    "sources": [
     "arxiv"
    ],
-   "score": 9,
+   "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.154628
-  },
-  {
-   "key": "arxiv:2611.14267",
-   "title": "Achieving Robust Channel Estimation Neural Networks on Doppler effects by Designed Training Data",
-   "url": "https://arxiv.org/abs/2611.14267",
-   "kind": "paper",
-   "topic": "sp",
-   "topic_label": "Signal processing",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-10T16:11:11Z",
-   "first_seen_at": "2026-11-11T19:58:16Z",
-   "first_seen_pt": "Nov 11, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 7,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.151812
+   "rank": 0.148583
   },
   {
    "key": "arxiv:2610.37928",
@@ -12142,7 +12119,30 @@
    "score": 7,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.151644
+   "rank": 0.148028
+  },
+  {
+   "key": "arxiv:2611.14877",
+   "title": "Message-Passing-Based Bayesian Joint Channel Estimation and Data Detection for Pilot-Guard-Free AFDM",
+   "url": "https://arxiv.org/abs/2611.14877",
+   "kind": "paper",
+   "topic": "sp",
+   "topic_label": "Signal processing",
+   "site": "arXiv cs.IT",
+   "origin": "check",
+   "published_at": "2026-11-11T01:05:42Z",
+   "first_seen_at": "2026-11-13T20:15:50Z",
+   "first_seen_pt": "Nov 13, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 9,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.147323
   },
   {
    "key": "arxiv:2610.37079",
@@ -12165,30 +12165,7 @@
    "score": 11,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.150299
-  },
-  {
-   "key": "arxiv:2611.13699",
-   "title": "Residual-Closed-Loop SAGE-Brent Estimation for Unknown-Order Wideband Underwater Acoustic Channels",
-   "url": "https://arxiv.org/abs/2611.13699",
-   "kind": "paper",
-   "topic": "sp",
-   "topic_label": "Signal processing",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-10T07:45:00Z",
-   "first_seen_at": "2026-11-11T19:58:16Z",
-   "first_seen_pt": "Nov 11, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 9,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.149193
+   "rank": 0.146746
   },
   {
    "key": "arxiv:2610.36622",
@@ -12211,7 +12188,53 @@
    "score": 11,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.149185
+   "rank": 0.145685
+  },
+  {
+   "key": "arxiv:2611.14267",
+   "title": "Achieving Robust Channel Estimation Neural Networks on Doppler effects by Designed Training Data",
+   "url": "https://arxiv.org/abs/2611.14267",
+   "kind": "paper",
+   "topic": "sp",
+   "topic_label": "Signal processing",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-10T16:11:11Z",
+   "first_seen_at": "2026-11-11T19:58:16Z",
+   "first_seen_pt": "Nov 11, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 7,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.14464
+  },
+  {
+   "key": "arxiv:2611.13699",
+   "title": "Residual-Closed-Loop SAGE-Brent Estimation for Unknown-Order Wideband Underwater Acoustic Channels",
+   "url": "https://arxiv.org/abs/2611.13699",
+   "kind": "paper",
+   "topic": "sp",
+   "topic_label": "Signal processing",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-10T07:45:00Z",
+   "first_seen_at": "2026-11-11T19:58:16Z",
+   "first_seen_pt": "Nov 11, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 9,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.142144
   },
   {
    "key": "arxiv:2611.12457",
@@ -12234,7 +12257,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.143879
+   "rank": 0.137082
   },
   {
    "key": "arxiv:2611.11904",
@@ -12257,7 +12280,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.141289
+   "rank": 0.134614
   },
   {
    "key": "arxiv:2611.09687",
@@ -12280,7 +12303,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.124638
+   "rank": 0.118749
   },
   {
    "key": "arxiv:2611.09591",
@@ -12303,7 +12326,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.124332
+   "rank": 0.118458
   },
   {
    "key": "arxiv:2611.08803",
@@ -12326,7 +12349,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.12043
+   "rank": 0.11474
   },
   {
    "key": "arxiv:2611.10052",
@@ -12349,7 +12372,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.120264
+   "rank": 0.114582
   },
   {
    "key": "arxiv:2611.08342",
@@ -12372,7 +12395,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.118832
+   "rank": 0.113218
   },
   {
    "key": "arxiv:2611.07311",
@@ -12395,7 +12418,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.115092
+   "rank": 0.109655
   },
   {
    "key": "arxiv:2611.06432",
@@ -12418,7 +12441,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.111956
+   "rank": 0.106667
   },
   {
    "key": "arxiv:2611.06271",
@@ -12441,7 +12464,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.111428
+   "rank": 0.106163
   },
   {
    "key": "arxiv:2611.05999",
@@ -12464,7 +12487,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.110403
+   "rank": 0.105187
   },
   {
    "key": "arxiv:2611.03482",
@@ -12487,7 +12510,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.102416
+   "rank": 0.097577
   },
   {
    "key": "arxiv:2611.02343",
@@ -12510,7 +12533,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.098957
+   "rank": 0.094282
   },
   {
    "key": "arxiv:2611.01590",
@@ -12533,7 +12556,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.095067
+   "rank": 0.090575
   },
   {
    "key": "arxiv:2611.01114",
@@ -12556,7 +12579,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.092688
+   "rank": 0.088309
   },
   {
    "key": "arxiv:2611.00910",
@@ -12579,7 +12602,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.091951
+   "rank": 0.087607
   },
   {
    "key": "arxiv:2611.00862",
@@ -12602,7 +12625,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.091754
+   "rank": 0.08742
   },
   {
    "key": "arxiv:2611.00648",
@@ -12625,7 +12648,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.090502
+   "rank": 0.086226
   },
   {
    "key": "arxiv:2610.41997",
@@ -12648,7 +12671,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.088157
+   "rank": 0.083992
   },
   {
    "key": "arxiv:2610.41580",
@@ -12671,7 +12694,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.087172
+   "rank": 0.083053
   },
   {
    "key": "arxiv:2610.41415",
@@ -12694,7 +12717,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.086656
+   "rank": 0.082562
   },
   {
    "key": "arxiv:2610.40107",
@@ -12717,7 +12740,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.083451
+   "rank": 0.079509
   },
   {
    "key": "arxiv:2610.39110",
@@ -12740,7 +12763,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.081197
+   "rank": 0.077361
   },
   {
    "key": "arxiv:2610.38484",
@@ -12763,7 +12786,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.078577
+   "rank": 0.074865
   },
   {
    "key": "arxiv:2610.38074",
@@ -12786,7 +12809,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.077097
+   "rank": 0.073455
   },
   {
    "key": "arxiv:2610.37391",
@@ -12809,7 +12832,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.075759
+   "rank": 0.07218
   },
   {
    "key": "arxiv:2610.36914",
@@ -12832,7 +12855,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.074898
+   "rank": 0.07136
   },
   {
    "key": "arxiv:2609.33227",
@@ -12855,7 +12878,7 @@
    "score": null,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.016623
+   "rank": 0.015838
   },
   {
    "key": "hn:43323071",
@@ -12878,7 +12901,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": 61,
-   "rank": 0.549216
+   "rank": 0.544394
   },
   {
    "key": "hn:46544981",
@@ -12924,7 +12947,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": 4,
-   "rank": 0.27645
+   "rank": 0.271627
   },
   {
    "key": "url:f6e85c12425c6387",
@@ -12962,7 +12985,7 @@
    "first_seen_at": "2026-12-17T18:11:17Z",
    "first_seen_pt": "Dec 17, 2026",
    "is_new": true,
-   "new_today": true,
+   "new_today": false,
    "discussion_url": null,
    "sources": [
     "acm"
@@ -12970,7 +12993,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.925642
+   "rank": 0.881911
   },
   {
    "key": "yt:HSJNuL6fRrc",
@@ -12985,7 +13008,7 @@
    "first_seen_at": "2026-12-17T18:11:17Z",
    "first_seen_pt": "Dec 17, 2026",
    "is_new": true,
-   "new_today": true,
+   "new_today": false,
    "discussion_url": null,
    "sources": [
     "acm"
@@ -12993,7 +13016,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.925487
+   "rank": 0.881764
   },
   {
    "key": "yt:hV4ppXuGPTY",
@@ -13016,7 +13039,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.20215
+   "rank": 0.192599
   },
   {
    "key": "yt:8P9Q3Ow4qjY",
@@ -13039,7 +13062,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:A1n5Hhwtz78",
@@ -13062,7 +13085,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:VOGjHxlisyo",
@@ -13085,7 +13108,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:h6MfM8EFkGg",
@@ -13108,7 +13131,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:iMIqEpzxN9Y",
@@ -13131,7 +13154,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:qs2QcycggWU",
@@ -13154,7 +13177,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:xGkyZw98Tug",
@@ -13177,7 +13200,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:fHeqhzOfcWs",
@@ -13200,7 +13223,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.000699
+   "rank": 0.000666
   },
   {
    "key": "yt:zdJ9Tbm8ALg",
@@ -13223,7 +13246,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 4.8e-05
+   "rank": 4.6e-05
   },
   {
    "key": "yt:5bqsyF1zhR8",
@@ -13269,7 +13292,7 @@
    "score": 11,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.939662
+   "rank": 0.895269
   },
   {
    "key": "arxiv:2612.27685",
@@ -13292,7 +13315,7 @@
    "score": 11,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.917908
+   "rank": 0.874543
   },
   {
    "key": "arxiv:2612.27306",
@@ -13315,7 +13338,7 @@
    "score": 11,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.900156
+   "rank": 0.857629
   },
   {
    "key": "arxiv:2612.26495",
@@ -13330,15 +13353,15 @@
    "first_seen_at": "2026-12-17T18:11:17Z",
    "first_seen_pt": "Dec 17, 2026",
    "is_new": true,
-   "new_today": true,
+   "new_today": false,
    "discussion_url": null,
    "sources": [
     "arxiv"
    ],
    "score": 9,
-   "citation_count": null,
+   "citation_count": 0,
    "comment_count": null,
-   "rank": 0.895879
+   "rank": 0.853554
   },
   {
    "key": "arxiv:2612.26446",
@@ -13353,15 +13376,15 @@
    "first_seen_at": "2026-12-17T18:11:17Z",
    "first_seen_pt": "Dec 17, 2026",
    "is_new": true,
-   "new_today": true,
+   "new_today": false,
    "discussion_url": null,
    "sources": [
     "arxiv"
    ],
    "score": 9,
-   "citation_count": null,
+   "citation_count": 0,
    "comment_count": null,
-   "rank": 0.894972
+   "rank": 0.85269
   },
   {
    "key": "arxiv:2612.26267",
@@ -13376,15 +13399,15 @@
    "first_seen_at": "2026-12-17T18:11:17Z",
    "first_seen_pt": "Dec 17, 2026",
    "is_new": true,
-   "new_today": true,
+   "new_today": false,
    "discussion_url": null,
    "sources": [
     "arxiv"
    ],
    "score": 11,
-   "citation_count": null,
+   "citation_count": 0,
    "comment_count": null,
-   "rank": 0.890955
+   "rank": 0.848863
   },
   {
    "key": "arxiv:2612.26029",
@@ -13399,7 +13422,7 @@
    "first_seen_at": "2026-12-17T18:11:17Z",
    "first_seen_pt": "Dec 17, 2026",
    "is_new": true,
-   "new_today": true,
+   "new_today": false,
    "discussion_url": null,
    "sources": [
     "arxiv"
@@ -13407,7 +13430,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.88575
+   "rank": 0.843903
   },
   {
    "key": "arxiv:2612.22297",
@@ -13430,7 +13453,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.813665
+   "rank": 0.775224
   },
   {
    "key": "arxiv:2612.22213",
@@ -13453,7 +13476,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.812363
+   "rank": 0.773984
   },
   {
    "key": "arxiv:2612.20997",
@@ -13476,7 +13499,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.780268
+   "rank": 0.743405
   },
   {
    "key": "arxiv:2612.20744",
@@ -13499,7 +13522,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.773219
+   "rank": 0.736689
   },
   {
    "key": "arxiv:2612.20625",
@@ -13522,7 +13545,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.768742
+   "rank": 0.732423
   },
   {
    "key": "arxiv:2612.19968",
@@ -13545,7 +13568,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.736666
+   "rank": 0.701863
   },
   {
    "key": "arxiv:2612.19926",
@@ -13568,7 +13591,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.735064
+   "rank": 0.700337
   },
   {
    "key": "arxiv:2612.18052",
@@ -13591,7 +13614,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.690973
+   "rank": 0.658329
   },
   {
    "key": "arxiv:2612.17684",
@@ -13614,7 +13637,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.677585
+   "rank": 0.645574
   },
   {
    "key": "arxiv:2612.17655",
@@ -13637,7 +13660,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.676935
+   "rank": 0.644953
   },
   {
    "key": "arxiv:2612.15913",
@@ -13660,7 +13683,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.648233
+   "rank": 0.617608
   },
   {
    "key": "arxiv:2612.15405",
@@ -13683,7 +13706,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.640756
+   "rank": 0.610484
   },
   {
    "key": "arxiv:2612.14136",
@@ -13706,7 +13729,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.618371
+   "rank": 0.589156
   },
   {
    "key": "arxiv:2612.15604",
@@ -13729,7 +13752,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.614041
+   "rank": 0.585031
   },
   {
    "key": "arxiv:2612.13975",
@@ -13752,7 +13775,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.613411
+   "rank": 0.584431
   },
   {
    "key": "arxiv:2612.12723",
@@ -13775,7 +13798,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.597584
+   "rank": 0.569352
   },
   {
    "key": "arxiv:2612.12631",
@@ -13798,7 +13821,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.59649
+   "rank": 0.56831
   },
   {
    "key": "arxiv:2612.12550",
@@ -13821,7 +13844,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.595221
+   "rank": 0.5671
   },
   {
    "key": "arxiv:2612.12230",
@@ -13844,7 +13867,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.587501
+   "rank": 0.559745
   },
   {
    "key": "arxiv:2612.11640",
@@ -13867,7 +13890,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.580718
+   "rank": 0.553282
   },
   {
    "key": "arxiv:2612.11473",
@@ -13890,7 +13913,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.578794
+   "rank": 0.551449
   },
   {
    "key": "arxiv:2612.11023",
@@ -13913,7 +13936,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.574393
+   "rank": 0.547257
   },
   {
    "key": "arxiv:2612.10903",
@@ -13936,7 +13959,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.57296
+   "rank": 0.545891
   },
   {
    "key": "arxiv:2612.10792",
@@ -13959,7 +13982,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.571224
+   "rank": 0.544237
   },
   {
    "key": "arxiv:2612.10096",
@@ -13982,7 +14005,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.558118
+   "rank": 0.53175
   },
   {
    "key": "arxiv:2612.09788",
@@ -14005,7 +14028,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.548622
+   "rank": 0.522703
   },
   {
    "key": "arxiv:2612.09690",
@@ -14028,7 +14051,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.546141
+   "rank": 0.520339
   },
   {
    "key": "arxiv:2612.09623",
@@ -14051,7 +14074,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.544337
+   "rank": 0.518621
   },
   {
    "key": "arxiv:2612.09345",
@@ -14074,7 +14097,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.535478
+   "rank": 0.51018
   },
   {
    "key": "arxiv:2612.09136",
@@ -14097,7 +14120,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.527109
+   "rank": 0.502206
   },
   {
    "key": "arxiv:2612.09112",
@@ -14120,7 +14143,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.526129
+   "rank": 0.501273
   },
   {
    "key": "arxiv:2612.08820",
@@ -14143,7 +14166,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.519032
+   "rank": 0.494511
   },
   {
    "key": "arxiv:2612.08721",
@@ -14166,7 +14189,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.516093
+   "rank": 0.491711
   },
   {
    "key": "arxiv:2612.06743",
@@ -14189,7 +14212,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.484611
+   "rank": 0.461716
   },
   {
    "key": "arxiv:2612.06126",
@@ -14212,7 +14235,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.475409
+   "rank": 0.452949
   },
   {
    "key": "arxiv:2612.06062",
@@ -14235,7 +14258,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.474776
+   "rank": 0.452345
   },
   {
    "key": "arxiv:2612.05518",
@@ -14258,7 +14281,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.469733
+   "rank": 0.447541
   },
   {
    "key": "arxiv:2612.05059",
@@ -14281,7 +14304,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.464304
+   "rank": 0.442368
   },
   {
    "key": "arxiv:2612.05051",
@@ -14304,7 +14327,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.464158
+   "rank": 0.442229
   },
   {
    "key": "arxiv:2612.05021",
@@ -14327,7 +14350,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.463679
+   "rank": 0.441773
   },
   {
    "key": "arxiv:2612.04805",
@@ -14350,7 +14373,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.460028
+   "rank": 0.438294
   },
   {
    "key": "arxiv:2612.03929",
@@ -14373,7 +14396,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.44975
+   "rank": 0.428502
   },
   {
    "key": "arxiv:2612.03614",
@@ -14396,7 +14419,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.446416
+   "rank": 0.425326
   },
   {
    "key": "arxiv:2612.03435",
@@ -14419,7 +14442,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.444557
+   "rank": 0.423554
   },
   {
    "key": "arxiv:2612.03123",
@@ -14442,7 +14465,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.440342
+   "rank": 0.419538
   },
   {
    "key": "arxiv:2612.02697",
@@ -14465,7 +14488,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.432882
+   "rank": 0.412431
   },
   {
    "key": "arxiv:2612.01643",
@@ -14488,7 +14511,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.42577
+   "rank": 0.405655
   },
   {
    "key": "arxiv:2612.01302",
@@ -14511,7 +14534,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.423054
+   "rank": 0.403068
   },
   {
    "key": "arxiv:2612.00934",
@@ -14534,7 +14557,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.419181
+   "rank": 0.399378
   },
   {
    "key": "arxiv:2612.00748",
@@ -14557,7 +14580,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.417334
+   "rank": 0.397617
   },
   {
    "key": "arxiv:2612.00428",
@@ -14580,7 +14603,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.413627
+   "rank": 0.394086
   },
   {
    "key": "arxiv:2612.00290",
@@ -14603,7 +14626,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.411964
+   "rank": 0.392501
   },
   {
    "key": "arxiv:2611.41868",
@@ -14626,7 +14649,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.41086
+   "rank": 0.39145
   },
   {
    "key": "arxiv:2611.41366",
@@ -14649,7 +14672,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.407799
+   "rank": 0.388533
   },
   {
    "key": "arxiv:2611.41141",
@@ -14672,7 +14695,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.406136
+   "rank": 0.386948
   },
   {
    "key": "arxiv:2611.41069",
@@ -14695,7 +14718,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.405698
+   "rank": 0.386532
   },
   {
    "key": "arxiv:2611.33651",
@@ -14718,7 +14741,7 @@
    "score": 11,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.385132
+   "rank": 0.370485
   },
   {
    "key": "arxiv:2611.30428",
@@ -14741,7 +14764,7 @@
    "score": 11,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.360616
+   "rank": 0.347127
   },
   {
    "key": "arxiv:2611.37594",
@@ -14764,7 +14787,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.351563
+   "rank": 0.334954
   },
   {
    "key": "arxiv:2611.36420",
@@ -14787,7 +14810,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.335999
+   "rank": 0.320125
   },
   {
    "key": "arxiv:2611.36176",
@@ -14810,7 +14833,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.334176
+   "rank": 0.318388
   },
   {
    "key": "arxiv:2611.35990",
@@ -14833,7 +14856,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.332513
+   "rank": 0.316804
   },
   {
    "key": "arxiv:2611.35898",
@@ -14856,7 +14879,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.331589
+   "rank": 0.315924
   },
   {
    "key": "arxiv:2611.33986",
@@ -14879,7 +14902,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.314149
+   "rank": 0.299308
   },
   {
    "key": "arxiv:2611.33881",
@@ -14902,7 +14925,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.313033
+   "rank": 0.298244
   },
   {
    "key": "arxiv:2611.33773",
@@ -14925,7 +14948,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.311741
+   "rank": 0.297013
   },
   {
    "key": "arxiv:2611.32849",
@@ -14948,7 +14971,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.303459
+   "rank": 0.289122
   },
   {
    "key": "arxiv:2611.32341",
@@ -14971,7 +14994,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.300003
+   "rank": 0.28583
   },
   {
    "key": "arxiv:2611.32164",
@@ -14994,7 +15017,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.298711
+   "rank": 0.284599
   },
   {
    "key": "arxiv:2611.32113",
@@ -15017,7 +15040,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.298265
+   "rank": 0.284174
   },
   {
    "key": "arxiv:2611.31840",
@@ -15040,7 +15063,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.295222
+   "rank": 0.281275
   },
   {
    "key": "arxiv:2611.31169",
@@ -15063,7 +15086,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.290334
+   "rank": 0.276618
   },
   {
    "key": "arxiv:2611.29292",
@@ -15086,7 +15109,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.270105
+   "rank": 0.257344
   },
   {
    "key": "arxiv:2611.28774",
@@ -15109,7 +15132,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.259804
+   "rank": 0.24753
   },
   {
    "key": "arxiv:2611.28539",
@@ -15132,7 +15155,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.255181
+   "rank": 0.243125
   },
   {
    "key": "arxiv:2611.04927",
@@ -15155,7 +15178,7 @@
    "score": 15,
    "citation_count": 2,
    "comment_count": null,
-   "rank": 0.225894
+   "rank": 0.220845
   },
   {
    "key": "arxiv:2611.23802",
@@ -15178,7 +15201,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.220048
+   "rank": 0.209652
   },
   {
    "key": "arxiv:2611.22322",
@@ -15201,7 +15224,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.210804
+   "rank": 0.200845
   },
   {
    "key": "arxiv:2611.22100",
@@ -15224,30 +15247,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.208757
-  },
-  {
-   "key": "arxiv:2611.21561",
-   "title": "Projection-Based Partitioned MiLAC Architecture for MU-MIMO Precoding",
-   "url": "https://arxiv.org/abs/2611.21561",
-   "kind": "paper",
-   "topic": "beamforming",
-   "topic_label": "Beamforming",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-16T18:40:02Z",
-   "first_seen_at": "2026-11-17T21:28:46Z",
-   "first_seen_pt": "Nov 17, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 9,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.205372
+   "rank": 0.198894
   },
   {
    "key": "arxiv:2611.10482",
@@ -15270,18 +15270,18 @@
    "score": 11,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.203003
+   "rank": 0.19696
   },
   {
-   "key": "arxiv:2611.20492",
-   "title": "Weighted Sum-Rate Optimization of Near-Field STAR-RIS-Aided ISAC Systems Under Hardware Impairments",
-   "url": "https://arxiv.org/abs/2611.20492",
+   "key": "arxiv:2611.21561",
+   "title": "Projection-Based Partitioned MiLAC Architecture for MU-MIMO Precoding",
+   "url": "https://arxiv.org/abs/2611.21561",
    "kind": "paper",
    "topic": "beamforming",
    "topic_label": "Beamforming",
-   "site": "arXiv cs.IT",
+   "site": "arXiv eess.SP",
    "origin": "check",
-   "published_at": "2026-11-16T04:04:29Z",
+   "published_at": "2026-11-16T18:40:02Z",
    "first_seen_at": "2026-11-17T21:28:46Z",
    "first_seen_pt": "Nov 17, 2026",
    "is_new": false,
@@ -15290,10 +15290,10 @@
    "sources": [
     "arxiv"
    ],
-   "score": 15,
+   "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.199282
+   "rank": 0.19567
   },
   {
    "key": "arxiv:2611.08813",
@@ -15316,7 +15316,30 @@
    "score": 7,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.195581
+   "rank": 0.189889
+  },
+  {
+   "key": "arxiv:2611.20492",
+   "title": "Weighted Sum-Rate Optimization of Near-Field STAR-RIS-Aided ISAC Systems Under Hardware Impairments",
+   "url": "https://arxiv.org/abs/2611.20492",
+   "kind": "paper",
+   "topic": "beamforming",
+   "topic_label": "Beamforming",
+   "site": "arXiv cs.IT",
+   "origin": "check",
+   "published_at": "2026-11-16T04:04:29Z",
+   "first_seen_at": "2026-11-17T21:28:46Z",
+   "first_seen_pt": "Nov 17, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 15,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.189867
   },
   {
    "key": "arxiv:2611.19921",
@@ -15339,7 +15362,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.192189
+   "rank": 0.183109
   },
   {
    "key": "arxiv:2611.05989",
@@ -15362,30 +15385,7 @@
    "score": 7,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.185455
-  },
-  {
-   "key": "arxiv:2611.18405",
-   "title": "Joint Optimization of Antenna Partitioning and Distortion-Aware Precoding for Massive MIMO-OFDM with Peak Cancellation and In-Band Distortion Compensation",
-   "url": "https://arxiv.org/abs/2611.18405",
-   "kind": "paper",
-   "topic": "beamforming",
-   "topic_label": "Beamforming",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-13T16:49:06Z",
-   "first_seen_at": "2026-11-16T22:42:26Z",
-   "first_seen_pt": "Nov 16, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 15,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.176351
+   "rank": 0.180241
   },
   {
    "key": "arxiv:2611.02109",
@@ -15408,7 +15408,30 @@
    "score": 9,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.172779
+   "rank": 0.168164
+  },
+  {
+   "key": "arxiv:2611.18405",
+   "title": "Joint Optimization of Antenna Partitioning and Distortion-Aware Precoding for Massive MIMO-OFDM with Peak Cancellation and In-Band Distortion Compensation",
+   "url": "https://arxiv.org/abs/2611.18405",
+   "kind": "paper",
+   "topic": "beamforming",
+   "topic_label": "Beamforming",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-13T16:49:06Z",
+   "first_seen_at": "2026-11-16T22:42:26Z",
+   "first_seen_pt": "Nov 16, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 15,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.16802
   },
   {
    "key": "arxiv:2611.17666",
@@ -15431,7 +15454,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.171158
+   "rank": 0.163072
   },
   {
    "key": "arxiv:2611.17654",
@@ -15454,53 +15477,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.171065
-  },
-  {
-   "key": "arxiv:2611.15557",
-   "title": "Set-Theoretic PAPR Reduction in Multi-Antenna Systems",
-   "url": "https://arxiv.org/abs/2611.15557",
-   "kind": "paper",
-   "topic": "beamforming",
-   "topic_label": "Beamforming",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-11T14:44:08Z",
-   "first_seen_at": "2026-11-13T20:15:50Z",
-   "first_seen_pt": "Nov 13, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 7,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.159041
-  },
-  {
-   "key": "arxiv:2611.15199",
-   "title": "Hybrid Precoding and Combining for O-RAN Massive MIMO Systems",
-   "url": "https://arxiv.org/abs/2611.15199",
-   "kind": "paper",
-   "topic": "beamforming",
-   "topic_label": "Beamforming",
-   "site": "arXiv cs.IT",
-   "origin": "check",
-   "published_at": "2026-11-11T08:49:30Z",
-   "first_seen_at": "2026-11-13T20:15:50Z",
-   "first_seen_pt": "Nov 13, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 15,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.157113
+   "rank": 0.162984
   },
   {
    "key": "arxiv:2610.39219",
@@ -15523,7 +15500,53 @@
    "score": 13,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.156594
+   "rank": 0.152744
+  },
+  {
+   "key": "arxiv:2611.15557",
+   "title": "Set-Theoretic PAPR Reduction in Multi-Antenna Systems",
+   "url": "https://arxiv.org/abs/2611.15557",
+   "kind": "paper",
+   "topic": "beamforming",
+   "topic_label": "Beamforming",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-11T14:44:08Z",
+   "first_seen_at": "2026-11-13T20:15:50Z",
+   "first_seen_pt": "Nov 13, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 7,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.151527
+  },
+  {
+   "key": "arxiv:2611.15199",
+   "title": "Hybrid Precoding and Combining for O-RAN Massive MIMO Systems",
+   "url": "https://arxiv.org/abs/2611.15199",
+   "kind": "paper",
+   "topic": "beamforming",
+   "topic_label": "Beamforming",
+   "site": "arXiv cs.IT",
+   "origin": "check",
+   "published_at": "2026-11-11T08:49:30Z",
+   "first_seen_at": "2026-11-13T20:15:50Z",
+   "first_seen_pt": "Nov 13, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 15,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.149691
   },
   {
    "key": "arxiv:2611.14882",
@@ -15546,7 +15569,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.154686
+   "rank": 0.147378
   },
   {
    "key": "arxiv:2611.14712",
@@ -15569,7 +15592,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.153104
+   "rank": 0.145871
   },
   {
    "key": "arxiv:2611.13768",
@@ -15592,7 +15615,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.149616
+   "rank": 0.142548
   },
   {
    "key": "arxiv:2611.12342",
@@ -15615,7 +15638,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.143527
+   "rank": 0.136746
   },
   {
    "key": "arxiv:2611.12250",
@@ -15638,7 +15661,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.143127
+   "rank": 0.136365
   },
   {
    "key": "arxiv:2611.12021",
@@ -15661,7 +15684,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.142056
+   "rank": 0.135345
   },
   {
    "key": "arxiv:2611.11849",
@@ -15684,7 +15707,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.140947
+   "rank": 0.134288
   },
   {
    "key": "arxiv:2611.11412",
@@ -15707,7 +15730,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.137008
+   "rank": 0.130535
   },
   {
    "key": "arxiv:2611.11283",
@@ -15730,7 +15753,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.135803
+   "rank": 0.129387
   },
   {
    "key": "arxiv:2611.10814",
@@ -15753,7 +15776,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.130756
+   "rank": 0.124578
   },
   {
    "key": "arxiv:2611.10589",
@@ -15776,7 +15799,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.128914
+   "rank": 0.122823
   },
   {
    "key": "arxiv:2611.10569",
@@ -15799,7 +15822,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.128755
+   "rank": 0.122672
   },
   {
    "key": "arxiv:2611.09763",
@@ -15822,7 +15845,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.124861
+   "rank": 0.118962
   },
   {
    "key": "arxiv:2611.09636",
@@ -15845,7 +15868,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.124453
+   "rank": 0.118573
   },
   {
    "key": "arxiv:2611.09409",
@@ -15868,7 +15891,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.123647
+   "rank": 0.117806
   },
   {
    "key": "arxiv:2611.08783",
@@ -15891,7 +15914,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.120251
+   "rank": 0.11457
   },
   {
    "key": "arxiv:2611.07823",
@@ -15914,7 +15937,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.117277
+   "rank": 0.111736
   },
   {
    "key": "arxiv:2611.07767",
@@ -15937,7 +15960,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.117041
+   "rank": 0.111512
   },
   {
    "key": "arxiv:2611.07724",
@@ -15960,7 +15983,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.116932
+   "rank": 0.111408
   },
   {
    "key": "arxiv:2611.07656",
@@ -15983,7 +16006,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.1167
+   "rank": 0.111186
   },
   {
    "key": "arxiv:2611.07548",
@@ -16006,7 +16029,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.116284
+   "rank": 0.11079
   },
   {
    "key": "arxiv:2611.06853",
@@ -16029,7 +16052,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.113257
+   "rank": 0.107906
   },
   {
    "key": "arxiv:2611.06235",
@@ -16052,7 +16075,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.111295
+   "rank": 0.106037
   },
   {
    "key": "arxiv:2611.05796",
@@ -16075,7 +16098,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.10934
+   "rank": 0.104174
   },
   {
    "key": "arxiv:2611.04552",
@@ -16098,7 +16121,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.105825
+   "rank": 0.100825
   },
   {
    "key": "arxiv:2611.04433",
@@ -16121,7 +16144,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.10542
+   "rank": 0.10044
   },
   {
    "key": "arxiv:2611.03398",
@@ -16144,7 +16167,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.102231
+   "rank": 0.097402
   },
   {
    "key": "arxiv:2611.03047",
@@ -16167,7 +16190,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.101439
+   "rank": 0.096647
   },
   {
    "key": "arxiv:2611.03000",
@@ -16190,7 +16213,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.101299
+   "rank": 0.096513
   },
   {
    "key": "arxiv:2611.02761",
@@ -16213,7 +16236,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.100605
+   "rank": 0.095852
   },
   {
    "key": "arxiv:2611.02662",
@@ -16236,7 +16259,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.100319
+   "rank": 0.09558
   },
   {
    "key": "arxiv:2611.02563",
@@ -16259,7 +16282,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.099983
+   "rank": 0.095259
   },
   {
    "key": "arxiv:2611.01881",
@@ -16282,7 +16305,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.096662
+   "rank": 0.092095
   },
   {
    "key": "arxiv:2611.01880",
@@ -16305,7 +16328,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.096643
+   "rank": 0.092078
   },
   {
    "key": "arxiv:2611.01650",
@@ -16328,7 +16351,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.09539
+   "rank": 0.090884
   },
   {
    "key": "arxiv:2611.00867",
@@ -16351,7 +16374,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.091769
+   "rank": 0.087434
   },
   {
    "key": "arxiv:2610.41612",
@@ -16374,7 +16397,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.087271
+   "rank": 0.083148
   },
   {
    "key": "arxiv:2610.41579",
@@ -16397,7 +16420,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.08717
+   "rank": 0.083052
   },
   {
    "key": "arxiv:2610.41248",
@@ -16420,7 +16443,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.086018
+   "rank": 0.081954
   },
   {
    "key": "arxiv:2610.40512",
@@ -16443,7 +16466,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.084019
+   "rank": 0.08005
   },
   {
    "key": "arxiv:2610.39533",
@@ -16466,7 +16489,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.082324
+   "rank": 0.078435
   },
   {
    "key": "arxiv:2610.39397",
@@ -16489,7 +16512,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.081984
+   "rank": 0.078111
   },
   {
    "key": "arxiv:2610.39082",
@@ -16512,7 +16535,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.08112
+   "rank": 0.077287
   },
   {
    "key": "arxiv:2610.39827",
@@ -16536,7 +16559,7 @@
    "score": null,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.081055
+   "rank": 0.077225
   },
   {
    "key": "arxiv:2610.38756",
@@ -16559,7 +16582,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.080324
+   "rank": 0.076529
   },
   {
    "key": "arxiv:2610.38483",
@@ -16582,7 +16605,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.078576
+   "rank": 0.074864
   },
   {
    "key": "arxiv:2610.38213",
@@ -16605,7 +16628,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.077641
+   "rank": 0.073973
   },
   {
    "key": "arxiv:2610.38794",
@@ -16629,7 +16652,7 @@
    "score": null,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.077139
+   "rank": 0.073495
   },
   {
    "key": "arxiv:2610.37794",
@@ -16652,7 +16675,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.076222
+   "rank": 0.072621
   },
   {
    "key": "arxiv:2610.35813",
@@ -16675,7 +16698,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.072468
+   "rank": 0.069044
   },
   {
    "key": "hn:34624795",
@@ -16698,7 +16721,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": 48,
-   "rank": 0.523723
+   "rank": 0.5189
   },
   {
    "key": "hn:28054017",
@@ -16721,7 +16744,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": 11,
-   "rank": 0.371298
+   "rank": 0.366475
   },
   {
    "key": "hn:38458233",
@@ -16744,7 +16767,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": 6,
-   "rank": 0.312904
+   "rank": 0.308081
   },
   {
    "key": "url:b6c8018b9e92728a",
@@ -16767,7 +16790,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.000989
+   "rank": 0.000942
   },
   {
    "key": "yt:39CZyDq3vSw",
@@ -16790,7 +16813,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:Cm3xQTWtBzs",
@@ -16813,7 +16836,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:L985zYsIuwc",
@@ -16836,7 +16859,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:NFfxUOCICFA",
@@ -16859,7 +16882,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:RLlx7wjNbWs",
@@ -16882,7 +16905,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:ZepQAw21HfA",
@@ -16905,7 +16928,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:am3Zs8QpLLY",
@@ -16928,7 +16951,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:imLiaLQGmB8",
@@ -16951,7 +16974,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:paB8xllH7IA",
@@ -16974,7 +16997,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.102085
+   "rank": 0.097262
   },
   {
    "key": "yt:K-O6wHRRICY",
@@ -16997,7 +17020,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.005877
+   "rank": 0.005599
   },
   {
    "key": "arxiv:2612.28202",
@@ -17020,7 +17043,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.934016
+   "rank": 0.889889
   },
   {
    "key": "arxiv:2612.27424",
@@ -17043,7 +17066,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.907987
+   "rank": 0.86509
   },
   {
    "key": "arxiv:2612.26330",
@@ -17058,7 +17081,7 @@
    "first_seen_at": "2026-12-17T18:11:17Z",
    "first_seen_pt": "Dec 17, 2026",
    "is_new": true,
-   "new_today": true,
+   "new_today": false,
    "discussion_url": null,
    "sources": [
     "arxiv"
@@ -17066,7 +17089,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.892271
+   "rank": 0.850116
   },
   {
    "key": "arxiv:2612.22454",
@@ -17089,53 +17112,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.815743
-  },
-  {
-   "key": "arxiv:2612.21830",
-   "title": "Image-Splitting Multiple Access: Hybrid Semantic-Bit Image Transmission in Cell-Free MIMO Networks",
-   "url": "https://arxiv.org/abs/2612.21830",
-   "kind": "paper",
-   "topic": "massive-mimo",
-   "topic_label": "Massive MIMO",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-12-14T09:26:29Z",
-   "first_seen_at": "2026-12-15T10:30:53Z",
-   "first_seen_pt": "Dec 15, 2026",
-   "is_new": true,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 9,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.806002
-  },
-  {
-   "key": "arxiv:2612.21814",
-   "title": "Constructions of Flexible 2D Sparse Golay Complementary Array Sets for Omnidirectional Transmission in Massive MIMO Systems",
-   "url": "https://arxiv.org/abs/2612.21814",
-   "kind": "paper",
-   "topic": "massive-mimo",
-   "topic_label": "Massive MIMO",
-   "site": "arXiv cs.IT",
-   "origin": "check",
-   "published_at": "2026-12-14T09:13:40Z",
-   "first_seen_at": "2026-12-15T10:30:53Z",
-   "first_seen_pt": "Dec 15, 2026",
-   "is_new": true,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 11,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.805647
+   "rank": 0.777204
   },
   {
    "key": "arxiv:2612.14718",
@@ -17158,7 +17135,53 @@
    "score": 9,
    "citation_count": 4,
    "comment_count": null,
-   "rank": 0.804725
+   "rank": 0.774944
+  },
+  {
+   "key": "arxiv:2612.21830",
+   "title": "Image-Splitting Multiple Access: Hybrid Semantic-Bit Image Transmission in Cell-Free MIMO Networks",
+   "url": "https://arxiv.org/abs/2612.21830",
+   "kind": "paper",
+   "topic": "massive-mimo",
+   "topic_label": "Massive MIMO",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-12-14T09:26:29Z",
+   "first_seen_at": "2026-12-15T10:30:53Z",
+   "first_seen_pt": "Dec 15, 2026",
+   "is_new": true,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 9,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.767923
+  },
+  {
+   "key": "arxiv:2612.21814",
+   "title": "Constructions of Flexible 2D Sparse Golay Complementary Array Sets for Omnidirectional Transmission in Massive MIMO Systems",
+   "url": "https://arxiv.org/abs/2612.21814",
+   "kind": "paper",
+   "topic": "massive-mimo",
+   "topic_label": "Massive MIMO",
+   "site": "arXiv cs.IT",
+   "origin": "check",
+   "published_at": "2026-12-14T09:13:40Z",
+   "first_seen_at": "2026-12-15T10:30:53Z",
+   "first_seen_pt": "Dec 15, 2026",
+   "is_new": true,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 11,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.767585
   },
   {
    "key": "arxiv:2612.21619",
@@ -17181,7 +17204,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.801934
+   "rank": 0.764048
   },
   {
    "key": "arxiv:2612.19837",
@@ -17204,7 +17227,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.731549
+   "rank": 0.696988
   },
   {
    "key": "arxiv:2612.18224",
@@ -17227,7 +17250,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.69494
+   "rank": 0.662108
   },
   {
    "key": "arxiv:2612.15119",
@@ -17250,7 +17273,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.636727
+   "rank": 0.606646
   },
   {
    "key": "arxiv:2612.12445",
@@ -17273,7 +17296,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.592505
+   "rank": 0.564513
   },
   {
    "key": "arxiv:2612.11669",
@@ -17296,7 +17319,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.581046
+   "rank": 0.553595
   },
   {
    "key": "arxiv:2612.08341",
@@ -17319,7 +17342,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.503912
+   "rank": 0.480105
   },
   {
    "key": "arxiv:2612.07638",
@@ -17342,7 +17365,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.49732
+   "rank": 0.473825
   },
   {
    "key": "arxiv:2612.03625",
@@ -17365,7 +17388,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.44654
+   "rank": 0.425444
   },
   {
    "key": "arxiv:2612.01634",
@@ -17388,7 +17411,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.425731
+   "rank": 0.405618
   },
   {
    "key": "arxiv:2612.01490",
@@ -17411,7 +17434,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.424404
+   "rank": 0.404353
   },
   {
    "key": "arxiv:2611.30051",
@@ -17434,7 +17457,7 @@
    "score": 15,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.357425
+   "rank": 0.344086
   },
   {
    "key": "arxiv:2611.35905",
@@ -17457,7 +17480,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.331652
+   "rank": 0.315983
   },
   {
    "key": "arxiv:2611.30128",
@@ -17480,7 +17503,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.283313
+   "rank": 0.269928
   },
   {
    "key": "arxiv:2611.27832",
@@ -17503,7 +17526,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.249441
+   "rank": 0.237657
   },
   {
    "key": "arxiv:2611.16996",
@@ -17526,76 +17549,7 @@
    "score": 13,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.242653
-  },
-  {
-   "key": "arxiv:2611.26133",
-   "title": "Absolute User Fairness for a Downlink Multiuser MIMO-NOMA System",
-   "url": "https://arxiv.org/abs/2611.26133",
-   "kind": "paper",
-   "topic": "massive-mimo",
-   "topic_label": "Massive MIMO",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-19T13:53:31Z",
-   "first_seen_at": "2026-11-20T20:54:29Z",
-   "first_seen_pt": "Nov 20, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 9,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.235923
-  },
-  {
-   "key": "arxiv:2611.25968",
-   "title": "Feedback-Free FDD Cell-Free Massive MIMO With Sparse AP Activation and Dual-Mode Precoding",
-   "url": "https://arxiv.org/abs/2611.25968",
-   "kind": "paper",
-   "topic": "massive-mimo",
-   "topic_label": "Massive MIMO",
-   "site": "arXiv cs.IT",
-   "origin": "check",
-   "published_at": "2026-11-19T11:53:27Z",
-   "first_seen_at": "2026-11-20T20:54:29Z",
-   "first_seen_pt": "Nov 20, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 13,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.234951
-  },
-  {
-   "key": "arxiv:2611.25897",
-   "title": "DISC: A Deterministic Instantaneous-SINR Combiner for Uplink Massive MIMO Systems",
-   "url": "https://arxiv.org/abs/2611.25897",
-   "kind": "paper",
-   "topic": "massive-mimo",
-   "topic_label": "Massive MIMO",
-   "site": "arXiv eess.SP",
-   "origin": "check",
-   "published_at": "2026-11-19T10:48:54Z",
-   "first_seen_at": "2026-11-20T20:54:29Z",
-   "first_seen_pt": "Nov 20, 2026",
-   "is_new": false,
-   "new_today": false,
-   "discussion_url": null,
-   "sources": [
-    "arxiv"
-   ],
-   "score": 11,
-   "citation_count": 0,
-   "comment_count": null,
-   "rank": 0.23443
+   "rank": 0.234737
   },
   {
    "key": "arxiv:2611.15393",
@@ -17618,7 +17572,7 @@
    "score": 13,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.233327
+   "rank": 0.225851
   },
   {
    "key": "arxiv:2611.15285",
@@ -17641,7 +17595,76 @@
    "score": 11,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.232712
+   "rank": 0.225265
+  },
+  {
+   "key": "arxiv:2611.26133",
+   "title": "Absolute User Fairness for a Downlink Multiuser MIMO-NOMA System",
+   "url": "https://arxiv.org/abs/2611.26133",
+   "kind": "paper",
+   "topic": "massive-mimo",
+   "topic_label": "Massive MIMO",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-19T13:53:31Z",
+   "first_seen_at": "2026-11-20T20:54:29Z",
+   "first_seen_pt": "Nov 20, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 9,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.224777
+  },
+  {
+   "key": "arxiv:2611.25968",
+   "title": "Feedback-Free FDD Cell-Free Massive MIMO With Sparse AP Activation and Dual-Mode Precoding",
+   "url": "https://arxiv.org/abs/2611.25968",
+   "kind": "paper",
+   "topic": "massive-mimo",
+   "topic_label": "Massive MIMO",
+   "site": "arXiv cs.IT",
+   "origin": "check",
+   "published_at": "2026-11-19T11:53:27Z",
+   "first_seen_at": "2026-11-20T20:54:29Z",
+   "first_seen_pt": "Nov 20, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 13,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.223851
+  },
+  {
+   "key": "arxiv:2611.25897",
+   "title": "DISC: A Deterministic Instantaneous-SINR Combiner for Uplink Massive MIMO Systems",
+   "url": "https://arxiv.org/abs/2611.25897",
+   "kind": "paper",
+   "topic": "massive-mimo",
+   "topic_label": "Massive MIMO",
+   "site": "arXiv eess.SP",
+   "origin": "check",
+   "published_at": "2026-11-19T10:48:54Z",
+   "first_seen_at": "2026-11-20T20:54:29Z",
+   "first_seen_pt": "Nov 20, 2026",
+   "is_new": false,
+   "new_today": false,
+   "discussion_url": null,
+   "sources": [
+    "arxiv"
+   ],
+   "score": 11,
+   "citation_count": 0,
+   "comment_count": null,
+   "rank": 0.223355
   },
   {
    "key": "arxiv:2611.24553",
@@ -17664,7 +17687,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.224998
+   "rank": 0.214368
   },
   {
    "key": "arxiv:2611.24064",
@@ -17687,7 +17710,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.222252
+   "rank": 0.211752
   },
   {
    "key": "arxiv:2611.23436",
@@ -17710,7 +17733,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.21623
+   "rank": 0.206015
   },
   {
    "key": "arxiv:2611.20058",
@@ -17733,7 +17756,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.19403
+   "rank": 0.184864
   },
   {
    "key": "arxiv:2611.19959",
@@ -17756,7 +17779,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.192789
+   "rank": 0.183681
   },
   {
    "key": "arxiv:2611.18947",
@@ -17779,7 +17802,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.177899
+   "rank": 0.169494
   },
   {
    "key": "arxiv:2611.16305",
@@ -17802,7 +17825,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.163821
+   "rank": 0.156081
   },
   {
    "key": "arxiv:2611.12223",
@@ -17825,7 +17848,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.143023
+   "rank": 0.136266
   },
   {
    "key": "arxiv:2611.10954",
@@ -17848,7 +17871,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.132064
+   "rank": 0.125825
   },
   {
    "key": "arxiv:2611.06576",
@@ -17871,7 +17894,7 @@
    "score": 15,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.112426
+   "rank": 0.107115
   },
   {
    "key": "arxiv:2611.06566",
@@ -17894,7 +17917,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.1124
+   "rank": 0.10709
   },
   {
    "key": "arxiv:2611.03922",
@@ -17917,7 +17940,7 @@
    "score": 13,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.103068
+   "rank": 0.098199
   },
   {
    "key": "arxiv:2611.03193",
@@ -17940,7 +17963,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.101778
+   "rank": 0.096969
   },
   {
    "key": "arxiv:2611.02552",
@@ -17963,7 +17986,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.099921
+   "rank": 0.0952
   },
   {
    "key": "arxiv:2611.01107",
@@ -17986,7 +18009,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.09267
+   "rank": 0.088291
   },
   {
    "key": "arxiv:2610.40229",
@@ -18010,7 +18033,7 @@
    "score": null,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.081055
+   "rank": 0.077225
   },
   {
    "key": "arxiv:2610.38855",
@@ -18033,7 +18056,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.080486
+   "rank": 0.076683
   },
   {
    "key": "arxiv:2610.37424",
@@ -18056,7 +18079,7 @@
    "score": 11,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.075818
+   "rank": 0.072236
   },
   {
    "key": "arxiv:2610.36609",
@@ -18079,7 +18102,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.07405
+   "rank": 0.070552
   },
   {
    "key": "arxiv:2610.33982",
@@ -18102,7 +18125,7 @@
    "score": null,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.066492
+   "rank": 0.063351
   },
   {
    "key": "arxiv:2610.29883",
@@ -18125,7 +18148,7 @@
    "score": null,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.054546
+   "rank": 0.051969
   },
   {
    "key": "arxiv:2610.17785",
@@ -18148,7 +18171,7 @@
    "score": null,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.036707
+   "rank": 0.034972
   },
   {
    "key": "hn:24026416",
@@ -18171,7 +18194,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": 35,
-   "rank": 0.490321
+   "rank": 0.485498
   },
   {
    "key": "hn:16590022",
@@ -18194,7 +18217,7 @@
    "score": null,
    "citation_count": null,
    "comment_count": 1,
-   "rank": 0.17718
+   "rank": 0.172357
   },
   {
    "key": "yt:P2Bu3SOAFzo",
@@ -18217,7 +18240,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.667781
+   "rank": 0.636232
   },
   {
    "key": "yt:hzf8wUwJEQU",
@@ -18240,7 +18263,7 @@
    "score": 7,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.065655
+   "rank": 0.062554
   },
   {
    "key": "arxiv:2612.28641",
@@ -18263,7 +18286,7 @@
    "score": 9,
    "citation_count": null,
    "comment_count": null,
-   "rank": 0.942628
+   "rank": 0.898094
   },
   {
    "key": "arxiv:2612.16163",
@@ -18286,7 +18309,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.656289
+   "rank": 0.625283
   },
   {
    "key": "arxiv:2612.14476",
@@ -18309,7 +18332,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.626435
+   "rank": 0.596839
   },
   {
    "key": "arxiv:2612.11655",
@@ -18332,7 +18355,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.58092
+   "rank": 0.553475
   },
   {
    "key": "arxiv:2612.01371",
@@ -18355,7 +18378,7 @@
    "score": 9,
    "citation_count": 1,
    "comment_count": null,
-   "rank": 0.498601
+   "rank": 0.478593
   },
   {
    "key": "arxiv:2611.38477",
@@ -18378,7 +18401,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.360576
+   "rank": 0.343541
   },
   {
    "key": "arxiv:2611.19640",
@@ -18401,7 +18424,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.187301
+   "rank": 0.178452
   },
   {
    "key": "arxiv:2611.16646",
@@ -18424,7 +18447,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.165939
+   "rank": 0.1581
   },
   {
    "key": "arxiv:2611.14042",
@@ -18447,7 +18470,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.150881
+   "rank": 0.143753
   },
   {
    "key": "arxiv:2611.09003",
@@ -18470,7 +18493,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.121789
+   "rank": 0.116035
   },
   {
    "key": "arxiv:2611.07306",
@@ -18493,7 +18516,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.115042
+   "rank": 0.109607
   },
   {
    "key": "arxiv:2611.05128",
@@ -18516,7 +18539,7 @@
    "score": 7,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.107354
+   "rank": 0.102282
   },
   {
    "key": "arxiv:2610.36637",
@@ -18539,7 +18562,7 @@
    "score": 9,
    "citation_count": 0,
    "comment_count": null,
-   "rank": 0.074151
+   "rank": 0.070648
   }
  ]
 }
